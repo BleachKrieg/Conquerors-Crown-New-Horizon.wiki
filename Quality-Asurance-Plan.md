@@ -32,8 +32,11 @@ We will be using github issues to keep track of the bugs, enhancements or other 
 
 ![Logotipo](https://cdn.discordapp.com/attachments/555497331848380447/685224093796401229/imatge_projecet.png)
 # Milestone delivery protocol
+### Mandatory Milestones
+There will be 3 obligatory milestones over all the projects these will be: 
 
-
+Vertical slice, Alpha and Gold.
+![Logotipo](https://cdn.discordapp.com/attachments/555497331848380447/685233620570603525/PROJECTE_EWE.png)
 # Bug properties
 
 
