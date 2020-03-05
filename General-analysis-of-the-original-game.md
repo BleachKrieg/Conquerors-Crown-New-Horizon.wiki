@@ -3,12 +3,12 @@
 
 * [Warcraft II](#Warcraft-II)
 
-* [Technical profile](#Technical-profile)
-  
 * [History of the game](#History-of-the-game)
 
 * [Plot and narrative](#Plot-and-narrative)
 
+* [Technical profile](#Technical-profile)
+  
 * [Other inspiring games](#Other-inspiring-games)
 
 
@@ -22,16 +22,17 @@ This games start with an empty map with a townhall for each player (in some game
 Leaving appart the game phases, there are also some elements that all RTS has like a minimap with fog of war, a complex HUD where you can control all the troops, buildings and resources, a tech tree (or research tree) to upgrade the troops and buildings, the management of dozens or hundreds of troops and an isometric view.
 
 ![Photo_RTS](https://media.discordapp.net/attachments/555497331848380447/685222275724738609/the-last-cohort-rts-game-jpg.png?width=776&height=438)
+
 # Warcraft II
-
-
-# Technical profile
 
 
 # History of the game
 
 
 # Plot and narrative
+
+
+# Technical profile
 
 
 # Other inspiring games
