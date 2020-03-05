@@ -5,7 +5,7 @@ Warcraft 2 is a medieval fantasy game, so it has to have an audio style that fit
 
 Almost all the SFX that are present in the game are been extracted from Warcraft III, because they have better quality than Wacraft II SFX. But when we were getting all the audio, we missed some sound effects and we took them from other websites.
 The music, instead, is the original of the game.
-[General audio source](https://www.sounds-resource.com/search/?q=warcraft). Here we found almost all SFX we need.
+* [General audio source](https://www.sounds-resource.com/search/?q=warcraft). Here we found almost all SFX we need.
 
 # Technical guideline:
 
