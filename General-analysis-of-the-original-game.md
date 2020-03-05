@@ -26,10 +26,10 @@ Leaving appart the game phases, there are also some elements that all RTS has li
 ![Photo_RTS](https://media.discordapp.net/attachments/555497331848380447/685222275724738609/the-last-cohort-rts-game-jpg.png?width=776&height=438)
 
 # Warcraft II
-
+![Photo_Warcraft](https://media.discordapp.net/attachments/555497331848380447/685235638932733989/Warcraft-II-Tides-of-Darkness-1.png)
 
 ## History of the game
-
+Warcraft II: Tides of Darkness is a fantasy real-time strategy game (RTS) developed by Blizzard Entertainment. It's the successor of Warcraft: Orcs & Humans (1994) and the predecesor of Warcraft III: Reign of Chaos (2002). It came out just over a year after the original game: it was released for DOS in 1995 and Mac OS in 1996. This game also recieved a single expansion titled Warcraft II: Beyond the Dark Portal which had two new campaigns and several multiplayer maps. Appart from the pc industry, it was also published for the PlayStation and Sega Saturn. In 1999 the Battle.net version was released and it replaced the MS-DOS version with a Windows one.
 
 ## Plot and narrative
 
