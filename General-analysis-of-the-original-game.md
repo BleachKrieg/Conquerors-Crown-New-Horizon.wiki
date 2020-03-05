@@ -35,7 +35,14 @@ After seeing the excellent response of Warcraft: Orcs & Humans (their first Warc
 Also, in 1999, the Battle.net edition came out for Windows and Mac due to Blizzard replaced the DOS version with a Windows version that included online service. This version also had some UI from StarCraft and more hotkeys.
 
 ## Plot and narrative
+The game depicts the events that continue after the First War and the Fall of Azeroth, following the Orc campaign in the first game. The remaining survivors of this brutal war fled to Lordaeron, the northern human kingdom and, naturally, the Orcs decided to conquer this city in what is known as the Second War. 
+At first, the Orcs were winning the war but due to an Orc rebelion initiated by Gul'dan, who seeks and raises the sunken Tomb of Sargeras, the Humans took the initiative. The Alliance (army of Humans) made a push to exterminate the orcs but Lothar, the commander of the Alliance, is slain. At the end, the Humans have to fight and destroy the dark portal that Gul'dan created and they manage to capture the Orc supreme commander and the remnants of his forces and they destroy the portal.
 
+In order to understand it better, here's the story related by Blizzard:
+
+"The human nation of Stormwind had fallen before the Horde. Knight Champion Anduin Lothar gathered the scattered remnants of the human army and led the refugees north across the Great Sea to the kingdom of Lordaeron. By enlisting the aid of other nations - humans, gnomes, elves, and dwarves - Lothar helped form a great Alliance to stand against the orcs and their ruthless new leader, Orgrim Doomhammer. The seemingly unstoppable Horde continued its rampage, reinforcing its growing army with savage trolls and brutish ogres. But, on the eve of victory, Gul'dan and his followers selfishly abandoned their allies to seek out powerful artifacts, forcing the weakened Horde to retreat. Doomhammer momentarily rallied the orcs when he slew Lothar in a harrowing battle, but the hero's death did not break the Alliance's resolve. Turalyon, Lothar's loyal lieutenant, quickly took up leadership of Azeroth's defenders and finally defeated the Horde."
+
+![Photo_History](https://media.discordapp.net/attachments/555497331848380447/685252034618064946/maxresdefault.png?width=777&height=438)
 
 ## Gameplay
 
