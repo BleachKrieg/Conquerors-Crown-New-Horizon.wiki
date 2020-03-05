@@ -28,7 +28,7 @@ While we have gone through the pre-production stage, we have followed the next s
 
 ### Alpha and beta workflow
 As a team we have agreed that every week since the 8 of March there will be a build made, and also one testing sesion each week made by the QA manager and maybe another team member, the day of the week may vary but the day of the build will allways be each friday.
-We will be using github issues to keep track of the bugs, enhancements or other requests
+We will be using github issues to keep track of the bugs, enhancements or other requests.
 
 ![Logotipo](https://cdn.discordapp.com/attachments/555497331848380447/685224093796401229/imatge_projecet.png)
 # Milestone delivery protocol
@@ -37,6 +37,9 @@ There will be 3 obligatory milestones over all the projects these will be:
 
 Vertical slice, Alpha and Gold.
 ![Logotipo](https://cdn.discordapp.com/attachments/555497331848380447/685233620570603525/PROJECTE_EWE.png)
+
+### Non Mandatory Milestones
+As a team we have decided that every Friday there will be A Build made, this means the next few days they will be for searching as many bugs as possible and fixing them.
 # Bug properties
 
 
