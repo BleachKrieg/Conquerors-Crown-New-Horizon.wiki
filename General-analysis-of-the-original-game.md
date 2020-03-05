@@ -1,7 +1,7 @@
 # Page content
-* [Warcraft II](#Warcraft-II)
-
 * [RTS genre](#RTS-genre)
+
+* [Warcraft II](#Warcraft-II)
 
 * [Technical profile](#Technical-profile)
   
@@ -12,10 +12,9 @@
 * [Other inspiring games](#Other-inspiring-games)
 
 
-# Warcraft II
-
-
 # RTS genre
+
+# Warcraft II
 
 
 # Technical profile
