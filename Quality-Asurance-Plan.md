@@ -15,16 +15,17 @@
 # Introduction
 In this part we will explain our Quality Asurance Plan, were you will find all the information realted to our Quality asurance process and components.
 
-1. Distribute all the different task through the members of the team (according to their Personal research).
-2. Updating our HacknPlan when one of the tasks is done.
-3. The Management manager will redistributes all the tasks and each member of the team will have to look for mistakes on that part asigned randomly on them.
-4. If some member founds some kind of error it will be reported to the author of that error and the task it will be considered as done when we can't find more errors.
-
 # Workflows
 
 ## Workflows
 ### Pre-production workflow
 While we have gone through the pre-production stage, we have followed the next scheme for the Concept Discovery milestone:
+
+1. Distribute all the different task through the members of the team (according to their Personal research).
+2. Updating our HacknPlan when one of the tasks is done.
+3. The Management manager will redistributes all the tasks and each member of the team will have to look for mistakes on that part asigned randomly on them.
+4. If some member founds some kind of error it will be reported to the author of that error and the task it will be considered as done when we can't find more errors.
+
 ### Alpha and beta workflow
 # Milestone delivery protocol
 
