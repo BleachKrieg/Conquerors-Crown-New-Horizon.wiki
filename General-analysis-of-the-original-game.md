@@ -3,11 +3,13 @@
 
 * [Warcraft II](#Warcraft-II)
 
-* [History of the game](#History-of-the-game)
+  * [History of the game](#History-of-the-game)
 
-* [Plot and narrative](#Plot-and-narrative)
+  * [Plot and narrative](#Plot-and-narrative)
 
-* [Technical profile](#Technical-profile)
+  * [Technical profile](#Technical-profile)
+
+  * [Market positioning](#Market-positioning)
   
 * [Other inspiring games](#Other-inspiring-games)
 
@@ -26,13 +28,16 @@ Leaving appart the game phases, there are also some elements that all RTS has li
 # Warcraft II
 
 
-# History of the game
+## History of the game
 
 
-# Plot and narrative
+## Plot and narrative
 
 
-# Technical profile
+## Technical profile
+
+
+## Market positioning
 
 
 # Other inspiring games
