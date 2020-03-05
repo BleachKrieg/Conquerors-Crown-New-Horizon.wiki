@@ -17,8 +17,10 @@ In this part we will explain our Quality Asurance Plan, were you will find all t
 
 # Workflows
 
+## Workflows
 ### Pre-production workflow
-
+While we have gone through the pre-production stage, we have followed the next scheme for the Concept Discovery milestone:
+### Alpha and beta workflow
 # Milestone delivery protocol
 
 
