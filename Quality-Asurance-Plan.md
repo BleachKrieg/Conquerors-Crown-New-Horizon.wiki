@@ -13,7 +13,7 @@
 
 
 # Introduction
-In this part we will explain our Quality Asurance Plan, were you will find all the information realted to our Quality asurance process and components
+In this part we will explain our Quality Asurance Plan, were you will find all the information realted to our Quality asurance process and components.
 
 # Workflows
 
