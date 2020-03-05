@@ -7,6 +7,8 @@
 
   * [Plot and narrative](#Plot-and-narrative)
 
+  * [Gameplay](#Gameplay)
+
   * [Technical profile](#Technical-profile)
 
   * [Market positioning](#Market-positioning)
@@ -33,6 +35,9 @@ After seeing the excellent response of Warcraft: Orcs & Humans (their first Warc
 Also, in 1999, the Battle.net edition came out for Windows and Mac due to Blizzard replaced the DOS version with a Windows version that included online service. This version also had some UI from StarCraft and more hotkeys.
 
 ## Plot and narrative
+
+
+## Gameplay
 
 
 ## Technical profile
