@@ -27,6 +27,7 @@ While we have gone through the pre-production stage, we have followed the next s
 4. If some member founds some kind of error it will be reported to the author of that error and the task it will be considered as done when we can't find more errors.
 
 ### Alpha and beta workflow
+As a team we have agreed that every week since the 8 of March there will be a build made, and also one testing sesion each week made by the QA manager, the day of the week may vary but the day of the build will allways be each friday 
 # Milestone delivery protocol
 
 
