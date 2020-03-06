@@ -13,8 +13,14 @@ In this document we will describe the graphical appearance, mood and artistic st
 
 | Sprite | Faction | Unit |
 | ---------- | -------------------------------------------------------------- |----------------------------------------- |
-| ![archer](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Wiki/Gifs/Archer.gif?raw=true)| Humans | Archer |
-| ![footman](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Wiki/Gifs/Footman.gif?raw=true)| Humans | Swordman |
+| ![gatherer](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Wiki/Gifs/Peasant.gif?raw=true) | Humans | Gatherer |
+| ![footman](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Wiki/Gifs/Footman.gif?raw=true) | Humans | Swordman |
+| ![archer](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Wiki/Gifs/Archer.gif?raw=true) | Humans | Archer |
+| ![knight](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Wiki/Gifs/Knight.gif?raw=true) | Humans | Knight |
+| ![peon](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Wiki/Gifs/Peon.gif?raw=true) | Orcs | Peon |
+| ![grunt](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Wiki/Gifs/Grunt.gif?raw=true) | Orcs | Grunt |
+| ![troll](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Wiki/Gifs/Troll.gif?raw=true) | Orcs | Troll |
+| ![ogre](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Wiki/Gifs/Ogre.gif?raw=true) | Orcs | Ogre |
 
 # Buildings
 
