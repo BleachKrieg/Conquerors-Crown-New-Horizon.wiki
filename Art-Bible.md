@@ -30,6 +30,8 @@ These are the units that are expected to be in our game. By clicking the name of
 
 # Buildings
 
+| ![ogre](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Forrest%20Dash/Game/textures/buildings/Human%20Buildings/human_buildings_summer.png?raw=true) | Orcs | [Ogre](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Forrest%20Dash/Game/textures/units/Orc%20Sprites/orc_ogre.png)|
+
 # Maps
 
 # Miscellaneous
