@@ -10,6 +10,7 @@ In this document we will describe the graphical appearance, mood and artistic st
 
 # Technical guideline
 
+All of the art files in our project are placed in the textures folder, then we divde the game art in 5 files. 
 # Units
 
 | Sprite | Faction | Unit |
