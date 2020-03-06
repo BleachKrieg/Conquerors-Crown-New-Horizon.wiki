@@ -34,6 +34,8 @@ We have 4 sprite sheets for the buildings, two humans and two orcs. Then one for
 
 ![human-summer](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Forrest%20Dash/Game/textures/buildings/Human%20Buildings/human_buildings_summer.png?raw=true)
 
+![human-winter](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Forrest%20Dash/Game/textures/buildings/Human%20Buildings/human_buildings_winter.png?raw=true)
+
 # Maps
 
 # Miscellaneous
