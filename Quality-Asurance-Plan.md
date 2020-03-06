@@ -52,8 +52,12 @@ All the members on the team will need to follow the next template each time a bu
   * **A:** Major bug that makes the game crash or freeze permanently (making not playable the game).
   * **B:** This kind of bug will make the game less playable like gameplay bug or game logic bug but the game still works
  (example: insted of jumping 3 meters jumps 1).
-  * **C:**
-
+  * **C:** Bug related with graphics or audio.
+* **Priority:** The level of importance of the bug itself.
+  * ** Very importnat** Bug that needs to be inmediatly fixed.
+  * ** Importnat** Bug that can be correcten in the next days.
+  * ** Normal** Bug can be fixed in a week.
+  * ** Not important** If there is no other higher bug this kind of bug can be fixed.
 # Process for Quality Testing
 
 
