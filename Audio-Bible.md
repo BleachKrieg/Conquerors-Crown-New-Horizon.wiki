@@ -20,6 +20,15 @@ The music folder, at the same time, has 2 folders that correspond to orc and hum
 | [Human](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/Music/Human) | If the player has chosen human side, all this tracks will be available. Battle files (5) are the background soundtracks, while briefing files (1) are for game instructions. Finally, there are 2 files for victory and defeat. |
 | [Orc](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/Music/Orc) | In this case files are the same as humans, but adapted to the orc side: 5 battle files, one briefing file and 2 files for victory and defeat. |
 
+## SFX
+
+SFX folder has a large number of files that are divided into 7 folders: Ambient, Buildings, Combat, Looting, Humans, Orcs, and UI.
+
+### Ambient
+
+It contains all files related to game environment and troops movement.
+| Sound type | Description |
+| [Ambient](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Ambient) | It contains all files related to game environment and troops movement. |
 # Technical guideline:
 
 Audio files are named with the first letter of every word in capitals, and are separated by underscores. The extension of the music files is .ogg and .wav for SFX files. 
