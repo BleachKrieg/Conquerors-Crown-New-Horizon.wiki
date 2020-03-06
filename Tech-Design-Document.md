@@ -1,7 +1,7 @@
-** Unnamed Game **
-** BleachKrieg **
-** 08/03/2020 **
-** TDD v0.8 **
+**Unnamed Game**
+**BleachKrieg**
+**08/03/2020**
+**TDD v0.8**
 
 This Tech Design Document accept small changes, if are proposed before the prototype release date.
 
