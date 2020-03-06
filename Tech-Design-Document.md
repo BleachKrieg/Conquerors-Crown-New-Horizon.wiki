@@ -6,27 +6,27 @@
 This Tech Design Document can be updated until the desired goals for an alpha version are decided.
 
 # Table of Contents
-* [1. Introduction](#introduction)
-* [2. Technical Goals](#technical-goals)
-* [3. Target Platform](#target-platform)
-* [4. External Tools to Develop](#external-tools-to-develop)
-* [5. Branching Policy](#branching-policies)
-* [6. Code Style Guidelines](#code-style-guidelines)
-  * [6.1. Naming Conventions](#naming-conventions)
-  * [6.2. Variables](#variables)
-  * [6.3. Loops](#loops)
-  * [6.4. Conditionals](#conditionals)
-  * [6.5. Classes and Structs](#classes-and-structs)
-  * [6.6. XML](#xml)
-  * [6.7. Comments](#comments)
-  * [6.8. Clean and Efficient](#clean-and-efficient)
-* [7. UML](#uml)
-* [8. Target Hardware](#target-hardware)
-* [9. Performance Budgets](#performance-budgets)
-* [10. Data Layout](#data-layouts)
-* [11. Version List](#version-list)
-* [12. External Libraries](#external-libraries)
-* [13. Build Delivery Method](#build-delivery-method)
+* [1. Introduction](#1-introduction)
+* [2. Technical Goals](#2-technical-goals)
+* [3. Target Platform](#3-target-platform)
+* [4. External Tools to Develop](#4-external-tools-to-develop)
+* [5. Branching Policy](#5-branching-policies)
+* [6. Code Style Guidelines](#6-code-style-guidelines)
+  * [6.1. Naming Conventions](#61-naming-conventions)
+  * [6.2. Variables](#62-variables)
+  * [6.3. Loops](#63-loops)
+  * [6.4. Conditionals](#64-conditionals)
+  * [6.5. Classes and Structs](#65-classes-and-structs)
+  * [6.6. XML](#66-xml)
+  * [6.7. Comments](#67-comments)
+  * [6.8. Clean and Efficient](#68-clean-and-efficient)
+* [7. UML](#7-uml)
+* [8. Target Hardware](#8-target-hardware)
+* [9. Performance Budgets](#9-performance-budgets)
+* [10. Data Layout](#10-data-layouts)
+* [11. Version List](#11-version-list)
+* [12. External Libraries](#12-external-libraries)
+* [13. Build Delivery Method](#13-build-delivery-method)
 
 # 1. Introduction
 This is the Tech Design Document for **Unnamed Game**. This project will be developed using C++ as coding language, STL as an internal library and SDL as an external library.
@@ -97,6 +97,13 @@ All in lowercase, with low bar
 ```
 life_points
 ```
+* Long term variables should be written like explained in the past two points.
+* Temportal variables, like indexes, counters, etc. can be short or one letter variables. For example:
+```
+i
+count
+```
+
   ## 6.2. Variables
   ## 6.3. Loops
   ## 6.4. Conditionals
@@ -111,3 +118,5 @@ life_points
 # 11. Version List
 # 12. External Libraries
 # 13. Build Delivery Method
+
+[Go Back to Top](#table-of-contents)
