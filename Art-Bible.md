@@ -7,6 +7,8 @@ In this document we will describe the graphical appearance, mood and artistic st
 
 # Art Style
 
+#Technical guideline:
+
 # Units
 
 # Buildings
