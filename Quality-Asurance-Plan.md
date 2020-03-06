@@ -33,7 +33,7 @@ We will be using github issues to keep track of the bugs, enhancements or other 
 ![Logotipo](https://cdn.discordapp.com/attachments/555497331848380447/685224093796401229/imatge_projecet.png)
 # Milestone delivery protocol
 ### Mandatory Milestones
-The weeek before each mandatory delivery our team will be making 3 times more sesions of testing.
+The weeek before each mandatory delivery our team will be making 2 times more sesions of testing.
 There will be 3 obligatory milestones over all the projects these will be: 
 
 Vertical slice, Alpha and Gold.
