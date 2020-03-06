@@ -45,7 +45,13 @@ As a team we have decided that every Friday there will be a Build made, this mea
 ![Logotipo](https://cdn.discordapp.com/attachments/555497331848380447/685580870647676990/weekle_schudle.png)
 # Bug properties
 All the members on the team will need to follow the next template each time a bug is found, explaining in detail each section of the bug report template handed to all team members.
-1. 
+
+* **Title:** Brief phrase pointing out what the bug is about.
+* **Description:** Short explanation of the bug found.
+* **Class:** Type of bug found, depending on the way it changes or affects our game it will be classified as: 
+* * **A:** 
+* * **B:**
+* * **C:**
 
 # Process for Quality Testing
 
