@@ -68,7 +68,7 @@ All the members on the team will need to follow the next template each time a bu
 * **Screenshots :** Just if it's possible (maybe it's related with audio so this part is optional).
 
 ### Our Labels
-![Logotipo](https://cdn.discordapp.com/attachments/555497331848380447/685629382273794131/unknown2.png)
+![Logotipo](https://cdn.discordapp.com/attachments/555497331848380447/685629720125243410/unknown.png)
 # Process for Quality Testing
 
 
