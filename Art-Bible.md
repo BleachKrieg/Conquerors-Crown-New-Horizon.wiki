@@ -30,6 +30,8 @@ These are the units that are expected to be in our game. By clicking the name of
 
 # Buildings
 
+We have 4 sprite sheets for the buildings, two humans and two orcs. Then one for summer and one for winter in each faction.
+
 ![human-summer](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Forrest%20Dash/Game/textures/buildings/Human%20Buildings/human_buildings_summer.png?raw=true)
 
 # Maps
