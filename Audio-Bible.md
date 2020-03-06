@@ -11,8 +11,9 @@ The music, instead, is the original of the game.
 
 Audio files are divided into 2 folders that contain music files and SFX files. The music folder, at the same time, has 2 folders that correspond to orc and human music.
 
-|----------| |--------------------------------------------------------------|
-|Title| |Description|
+| Title | Description |
+| ---------- | -------------------------------------------------------------- |
+| lbalba | blabla |
 
 # Technical guideline:
 
