@@ -66,6 +66,8 @@ All the members on the team will need to follow the next template each time a bu
 * **Step to reproduce the bug:** There will be an explanation step-by-step on how to reproduce the bug.
 * **Expected result:** There will be an explanation of what should happens after following the "Step to reproduce the bug".
 * **Screenshots :** Just if it's possible (maybe it's related with audio so this part is optional).
+
+## Our Labels
 # Process for Quality Testing
 
 
