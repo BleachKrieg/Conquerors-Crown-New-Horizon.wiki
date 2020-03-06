@@ -75,5 +75,4 @@ All the members on the team will need to follow the next template each time a bu
 Since every friday there will be a build of the game made the QA manager will lead a session of playtesting of the videogame with the team (on this session only team members will be able to try the game), this way we will be testing the game as soon as it's updated to the newest version ,all the team will be searching bugs for at least an hour, every bug found it will be reported to GitHub Issues.  
 
 ### External QA playtesting
-
-
+The external QA playtesting will be similar in time to the Internal, but the main diference is that this will be made by a person extern to the development team , so any team member will not be part of this external playtesting.The team will decide to bring a tester from outside of our project, this tester will need to have 0 relations with the CITM(UPC) and if the members of the team doesn't agree to bring a tester, the QA manager will be the one who chooses the tester.
