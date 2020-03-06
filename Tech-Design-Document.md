@@ -20,7 +20,7 @@ All the code files need to follow a set of rules, to keep it clean, understandab
 4. Between the variable type and the variable name should **not be any space, but tab**.
 5. All the variable groups should be tabbed until their **names are horizontally aligned**. There is no need for all the variable groups in the same file to be aligned.
 
-Examples in pdf document.
+Examples in [pdf document]().
 
 
 # Target Hardware
