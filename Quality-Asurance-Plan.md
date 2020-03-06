@@ -72,6 +72,8 @@ All the members on the team will need to follow the next template each time a bu
 # Process for Quality Testing
 
 ### Internal QA playtesting
-Since every friday there will be a build of the game made the QA manager will lead a session of playtesting of the videogame with the team, this way we will be testing the game as soon as it's updated to the newest version ,all the team searching bugs for at least an hour, every bug found it will be reported to GitHub Issues.  
+Since every friday there will be a build of the game made the QA manager will lead a session of playtesting of the videogame with the team (on this session only team members will be able to try the game), this way we will be testing the game as soon as it's updated to the newest version ,all the team will be searching bugs for at least an hour, every bug found it will be reported to GitHub Issues.  
+
+### External QA playtesting
 
 
