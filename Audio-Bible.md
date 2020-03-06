@@ -7,6 +7,14 @@ Almost all the SFX that are present in the game are been extracted from Warcraft
 The music, instead, is the original of the game.
 * [General audio source](https://www.sounds-resource.com/search/?q=warcraft). Here we found almost all SFX we need.
 
+# Content
+
+Audio files are divided into 2 folders that contain music files and SFX files. The music folder, at the same time, has 2 folders that correspond to orc and human music.
+
+|----------| |--------------------------------------------------------------|
+|Title| |Description|
+
 # Technical guideline:
 
 Audio files are named with the first letter of every word in capitals, and are separated by underscores. The extension of the music files is .ogg and .wav for SFX files. 
+***
