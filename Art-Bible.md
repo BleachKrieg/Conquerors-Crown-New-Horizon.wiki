@@ -39,12 +39,15 @@ We have 4 sprite sheets for the buildings, two humans and two orcs. Then one for
 # Maps
 
 Summer tiles
+
 ![summer-tiles](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Forrest%20Dash/Game/textures/maps/summer_map_tiles.png?raw=true)
 
 Winter Tiles
+
 ![winter-tiles](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Forrest%20Dash/Game/textures/maps/winter_map_tiles.png?raw=true)
 
 Wastelant Tiles
+
 ![wasteland-tiles](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Forrest%20Dash/Game/textures/maps/wasteland_map_tiles.png?raw=true)
 
 
