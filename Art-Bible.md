@@ -11,6 +11,11 @@ In this document we will describe the graphical appearance, mood and artistic st
 
 # Units
 
+| Sprite | Faction | Unit |
+| ---------- | -------------------------------------------------------------- |----------------------------------------- |
+| ![archer](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Wiki/Gifs/Archer.gif?raw=true)| Humans | Archer |
+| ![footman](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Wiki/Gifs/Footman.gif?raw=true)| Humans | Swordman |
+
 # Buildings
 
 # Maps
