@@ -20,4 +20,21 @@ We found this UI:
 //Image//
 
 # Our UI Implementation
+We adapted the contents of the Warcraft 2 UI to the warcraft 3 UI in this way (this is a scheme of where every element goes):
 
+//Image//
+
+## Menus flow diagram
+//Image//
+##Main menu
+//Image//
+##Options menu
+//Image//
+##Credits menu
+//Image//
+##Pause menu
+//Image//
+##In-game UI
+//Image//
+
+#Details of the In-game UI
