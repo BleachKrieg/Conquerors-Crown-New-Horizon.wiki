@@ -15,6 +15,7 @@ All of the art files in our project are placed in the textures folder, then we d
 All files are in png format and the untits sprite sheets are 512px x 512px or 1024px x 1024px. The nomenclature for the units is: "faction"_"name_of_the_unit", for example human_archer or orc_grunt. 
 
 # Units
+These are the units that are expected to be in our game. By clicking the name of the unit you can see the full sprite sheet.
 
 | Sprite | Faction | Unit |
 | ---------- | -------------------------------------------------------------- |----------------------------------------- |
