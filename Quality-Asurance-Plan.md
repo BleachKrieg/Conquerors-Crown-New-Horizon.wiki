@@ -78,5 +78,7 @@ Since every friday there will be a build of the game made the QA manager will le
 The external QA playtesting will be similar in time to the Internal, but the main diference is that this will be made by a person extern to the development team , so any team member will not be part of this external playtesting.The team will decide to bring a tester from outside of our project, this tester will need to have 0 relations with the CITM(UPC) and if the members of the team doesn't agree to bring a tester, the QA manager will be the one who chooses the tester.
 
 External playesting template:
-1. Presentation:
+1. **Presentation:**
+
 First we will explain who we are(the team), our goal and the reason to do this playtesting.
+2. 
