@@ -3,7 +3,7 @@
 **08/03/2020**  
 **TDD v0.8**
 
-This Tech Design Document accept small changes, if are proposed before the prototype release date.
++
 
 # Table of Contents
 * [1. Introduction](#introduction)
@@ -29,8 +29,25 @@ This Tech Design Document accept small changes, if are proposed before the proto
 * [13. Build Delivery Method](#build-delivery-method)
 
 # 1. Introduction
+This is the Tech Design Document for **Unnamed Game**. This project will be developed using C++ as coding language, STL as an internal library and SDL as an external library.
+
 # 2. Technical Goals
+  * 2D Ortogonal Map
+  * Random Enemy Waves
+  * Resource Management
+  * Allied Entities Control
+  * Building & Upgrading
+  * RTS Battle System
+
 # 3. Target Platform
+|Hardware       |Requirements            |
+|:------------- |:---------------------- |
+|CPU            |                        |
+|GPU            |                        |
+|RAM            |4096 MB                 |
+|Free Disk Space|250 MB                  |
+|OS             |Windows 10 (any version)|
+
 # 4. External Tools to Develop
 # 5. Branching Policy
 # 6. Code Style Guidelines
