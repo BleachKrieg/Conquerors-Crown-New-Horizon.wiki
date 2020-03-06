@@ -18,7 +18,7 @@ The music folder, at the same time, has 2 folders that correspond to orc and hum
 | ---------- | -------------------------------------------------------------- |
 | [Intro music](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/Music) | This soundtracks are played in the game main menu, before starting the game. There are 2 different files to choose. |
 | [Human](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/Music/Human) | If the player has chosen human side, all this tracks will be available. Battle files (5) are the background soundtracks, while briefing files (1) are for game instructions. Finally, there are 2 files for victory and defeat. |
-| [Orc](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/Music/Orc) | In this case files are the same as humans, but adapted to the orc side: 5 battle files, one briefing files and 2 files for victory and defeat. |
+| [Orc](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/Music/Orc) | In this case files are the same as humans, but adapted to the orc side: 5 battle files, one briefing file and 2 files for victory and defeat. |
 
 # Technical guideline:
 
