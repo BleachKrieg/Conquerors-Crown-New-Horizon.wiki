@@ -25,6 +25,30 @@ SFX folder has a large number of files that are divided into 7 folders: Ambient,
 | ---------- | -------------------------------------------------------------- |
 | [Buildings](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Buildings) | Here we have all SFX related with building construction, destruction, placement/cancellation and burn. Also, there is a special file for city main building when it is destroyed. |
 
+### Combat
+| Sound type | Description |
+| ---------- | -------------------------------------------------------------- |
+| [Combat](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Combat) | All battle SFX are placed here. Each unit has different SFX: Troll (axe throwing), archer (archer throwing), orc (metal heavy chop), footman (metal light slice). Only grunt and knight have the same SFX (metal medium chop). 
+
+### Looting
+
+### Human
+This folder has all human troop voices.
+| Sound type | Description |
+| ---------- | -------------------------------------------------------------- |
+| [](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Combat) |FIX SOUNDS
+
+### Orc
+This folder has all orc troop voices.
+| Sound type | Description |
+| ---------- | -------------------------------------------------------------- |
+
+### UI
+
+| Sound type | Description |
+| ---------- | -------------------------------------------------------------- |
+| [UI](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/UI) |And finally, all sounds related with button click, game pause, and quests are included here.
+
 # Technical guideline:
 Audio files are named with the first letter of every word in capitals, and are separated by underscores. The extension of the music files is .ogg and .wav for SFX files. 
 
