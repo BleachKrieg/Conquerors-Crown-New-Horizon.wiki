@@ -63,8 +63,29 @@ All the troops and buildings of the game can be seen in the Art bible section.
 ## Technical profile
 Due to this game had a release for Battle.net and it was made for two OS, it has different specs tables.
 
-When it was first released (PC and Mac):
+These are the requirements when it was first released (PC and Mac), the original game manuals:
+|  | PC | Mac |
+| ---------- | -------------------------------------------------------------- |----------------------------------------- |
+| Computer | 100% IBM PC compatible computer with a 486/33 MHz or better processor and at least 8mb of RAM | Macintosh with a 68040 or PowerPC processor and 8mb of RAM
+| OS | MS-DOS version 5.0 or higher, Windows 95 or Windows 3.1 | System 7.5 or higher 
+| Controls | Keyboard and a 100% Microsoft-compatible mouse | Keyboard and a mouse 
+| Disk drives |  Hard drive and CD-ROM drive | Hard drive and CD-ROM drive
+| Video | VESA 1.2 or higher compatible SuperVGA card | 13'' or better 256-color display 
+| Sound | Sound Blaster, General MIDI, Pro Audio Spectrum, Gravis Ultrasound or Microsoft Sound System card | Music is played straight from the Warcraft II CD
 
+These are the requirements of the Battle.net edition
+|  | PC | Mac |
+| ---------- | -------------------------------------------------------------- |----------------------------------------- |
+| OS | Windows 95/98/NT  | Mac OS 7.6 or higher
+| Processor | Pentium-60 or Equivalent | PowerPC 
+| RAM | 16mb RAM | 16mb RAM 
+| Hard drive disk |  80mb | 80mb
+| Disk drives | 2x CD-ROM Drive for Gameplay (4x CD-ROM for Cinematics) | 2x CD-ROM Drive for Gameplay (4x CD-ROM for Cinematics)
+| Sound | DirectX Compatible Sound Card | 
+| Monitor |  | Monitor Support for 256 Colors 640x480 Resolution
+| Multiplayer | 2 players: 14.4 KBps modem 2-8 players: Battle.net (requires low-latency internet connection with support for 32-bit applications) | 
+
+ 
 
 ## Market positioning
 
