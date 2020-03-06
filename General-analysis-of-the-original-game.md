@@ -85,10 +85,30 @@ These are the requirements of the Battle.net edition
 | Monitor |  | Monitor Support for 256 Colors 640x480 Resolution
 | Multiplayer | 2 players: 14.4 KBps modem 2-8 players: Battle.net (requires low-latency internet connection with support for 32-bit applications) | 
 
- 
+Apart from the computer version, there's also the console version for PlayStation and Sega Saturn, which the requirements are made according to the power of each of them.
 
 ## Market positioning
+Like it is said before, Warcraft: Orcs & Humans had an excellent receiving and this is why they immediatly started working on the sequel. The new game was released in December of 1995 and it archieved worldwide sales of 500.000 units the first three months and over 1.2 milion by November (1996). 
 
+With this sales, Warcraft II debuted at #2 on PC Data's monthly until April, that it dropped to the third position. Until November, the game stayed in PC Data's top 3 securing the first place three months (April, August and September). In November, it fell to the #5 position and exited the top 10 the following month. In 1997, Warcraft II stayed in the top 20 until March, but returned to the top 10 after June for two months. Finally, in September it fell to the top #20 and in October exited of this top.
+In the United States, this game was the second best selling game of 1996, selling 835.680 copies and earning $34.5 milions in that year.
+
+In July of 1998, Warcraft II reachead 2 milion global sales and passed 2.5 milion by the ens of the year. The game continued selling a lot of copies and in 2001 the worldwide sales surpassed 3 milion units, with two thirds from United States.
+
+Talking about criticism, this game got very good reviews, elevating Blizzard to an elite level like LucasArts.
+Here are some scores about the game:
+| Publication | Score |
+| ---------- | --------------
+| CGW | 4.5/5
+| Game Revolution | 91%
+| GameSpot | 93%
+| Next Generation | 5/5
+| The Adrenaline Vault | 91%
+| Computer Games Magazine | 4.5/5
+| Entertainment Weekly | A
+| Arcane | 8/10
+| Macworld | 4/5
+| MacUser | 4.5/5
 
 # Other inspiring games
 
