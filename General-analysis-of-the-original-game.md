@@ -50,7 +50,8 @@ About the expansion Warcraft II: Beyond the Dark Portal the story is afer the de
 ![Photo_History](https://media.discordapp.net/attachments/555497331848380447/685252034618064946/maxresdefault.png?width=777&height=438)
 
 ## Gameplay
-In this section will
+In this section will be commented an example of a one versus one in order to understand what is the game about.
+
 You start with a single peasant, which you have to use to build the Town Hall (your main building). There are only four material types: gold, wood, petroleum and food that you'll use to construct all the buildings and units. The game will give you a certain amount of every material in order to start the main constructions like the pig farm or the blacksmith. Like it is said in the RTS genre section, the first phase of the game is based in farm and explore: you have to build all your base while you're exploring and obtaining as many resources as possible. There are some elements around the map like mines so the exploration and control is very important. During this phase you can attack in order to slow and decrease the generation of enemy resources and control the main elemnts of the map but you have to be careful because the enemy will want the same as you.
 
 When you think that have enough troops and a powerful base, you can start your offensive expansion around the map. You have to move your troops and attack your enemy, gaining the control of strategy zones. When you have a neutral or enemy zone controlled, you can construct another Town Hall and crate a little base in order to generate more resources and troops. The game finishes when you defeat all enemy troops and destroy all structures but normally the enemy surrenders before that happens in order to not waste time.
