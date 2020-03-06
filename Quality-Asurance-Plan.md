@@ -82,4 +82,8 @@ External playesting template:
 
 First we will explain who we are(the team), our goal and the reason to do this playtesting, at least **2 min**.
 
-2. 
+2. **Pre-play:**
+Then we will ask them the next questions to know what kind of player are they.
+* What kind of games do you usually play?
+* Do you know what is an RTS or have you ever played one?
+
