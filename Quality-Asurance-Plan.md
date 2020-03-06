@@ -43,7 +43,8 @@ Vertical slice, Alpha and Gold.
 As a team we have decided that every Friday there will be a Build made, this means the next few days there will be a QA testing session with the purpose of searching as many bugs as possible,reporting them and also fixing them, and on monday there will also be another QA test session to be sure all the previous bugs were corrected correctly.
 ![Logotipo](https://cdn.discordapp.com/attachments/555497331848380447/685580870647676990/weekle_schudle.png)
 # Bug properties
-
+All the members on the team will need to follow the next template each time a bug is found, explaining in detail each section of the bug report template handed to all team members.
+1. 
 
 # Process for Quality Testing
 
