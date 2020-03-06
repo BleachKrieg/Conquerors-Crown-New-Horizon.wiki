@@ -61,7 +61,42 @@ The features will stack up in the develop branch, so it's important for the deve
 *GitHub Branching Policy diagram*
 
 # 6. Code Style Guidelines
+To keep the code clean and efficient it is needed to maintain a set of rules when the code is developed. So that, these are the guidelines:
   ## 6.1. Naming Conventions
+* All names, for variables, classes, methods and others, must be written in english.
+* All names, for variables, classes, methods and others, must never have more than one meaning.
+* Work with private variables, and use Get/Set methods to get or set the varaibles values. Do not use synonyms.
+### Indentation:  
+*using Allman style*
+```
+if (x == limit)
+{
+setX(1);
+}
+```
+```
+for (uint i = 0; i < max_value; ++i)
+{
+//code
+}
+```
+```
+while (i < max_value)
+{
+// code
+}
+```
+### Variables:
+must be in lowercase
+* Single Name:
+```
+width
+```
+* Compound Name:  
+All in lowercase, with low bar
+```
+life_points
+```
   ## 6.2. Variables
   ## 6.3. Loops
   ## 6.4. Conditionals
