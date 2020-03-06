@@ -10,7 +10,9 @@ In this document we will describe the graphical appearance, mood and artistic st
 
 # Technical guideline
 
-All of the art files in our project are placed in the textures folder, then we divde the game art in 5 files: units, buldings, maps, ui and miscellaneous. We divde the buildngs and units sprites in humans and orcs. We have a sprite sheet for each unit and two general sprite sheets for the buildings. All files are in png format and the untits sprite sheets are 512px x 512px or 1024px x 1024px.
+All of the art files in our project are placed in the textures folder, then we divde the game art in 5 files: units, buldings, maps, ui and miscellaneous. We divde the buildngs and units sprites in humans and orcs. We have a sprite sheet for each unit and two general sprite sheets for the buildings. 
+
+All files are in png format and the untits sprite sheets are 512px x 512px or 1024px x 1024px. The nomenclature for the units is: faction_name-of-the-unit
 
 # Units
 
