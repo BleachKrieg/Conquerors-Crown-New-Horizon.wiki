@@ -1,7 +1,7 @@
 **Unnamed Game**  
 **BleachKrieg**  
 **08/03/2020**  
-**TDD v0.8**
+**TDD v0.6**
 
 # Table of Contents
 * [1. Introduction](#introduction)
@@ -34,6 +34,7 @@ This is the Tech Design Document for **Unnamed Game**. This project will be deve
   * Random Enemy Waves
   * Resource Management
   * Allied Entities Control
+  * Artificial Intelligence for Entities
   * Building & Upgrading
   * RTS Battle System
 
