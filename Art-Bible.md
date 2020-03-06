@@ -27,4 +27,3 @@ In this document we will describe the graphical appearance, mood and artistic st
 
 # Maps
 
-## Sprite sheets
