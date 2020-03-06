@@ -27,7 +27,9 @@ SFX folder has a large number of files that are divided into 7 folders: Ambient,
 ### Ambient
 
 It contains all files related to game environment and troops movement.
+
 | Sound type | Description |
+| ---------- | -------------------------------------------------------------- |
 | [Ambient](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Ambient) | It contains all files related to game environment and troops movement. |
 # Technical guideline:
 
