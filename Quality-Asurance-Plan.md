@@ -58,6 +58,14 @@ All the members on the team will need to follow the next template each time a bu
   * **Importnat:** Bug that can be correcten in the next days.
   * **Normal:** Bug can be fixed in a week.
   * **Not important:** If there is no other higher bug this kind of bug can be fixed.
+* **Frequency:** The number of times that the bug appears.
+  * **Always:** The bug always appears in the same situation.
+  * **Regular:** The bug happens some times.
+  * **Low:** Bug almost never appears.
+  * **Randomly** This will be the case when the bug has an inexplicable trigger. 
+* **Step to reproduce the bug:** There will be an explanation step-by-step on how to reproduce the bug.
+* **Expected result:** There will be an explanation of what should happens after following the "Step to reproduce the bug".
+* **Screenshots :** Just if it's possible (maybe it's related with audio so this part is optional).
 # Process for Quality Testing
 
 
