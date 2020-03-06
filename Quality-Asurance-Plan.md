@@ -55,7 +55,7 @@ All the members on the team will need to follow the next template each time a bu
   * **C:** Bug related with graphics or audio.
 * **Priority:** The level of importance of the bug itself.
   * **Very importnat:** Bug that needs to be inmediatly fixed.
-  * **Importnat:** Bug that can be correcten in the next days.
+  * **Importnat:** Bug that can be corrected in the next days.
   * **Normal:** Bug can be fixed in a week.
   * **Not important:** If there is no other higher bug this kind of bug can be fixed.
 * **Frequency:** The number of times that the bug appears.
@@ -67,7 +67,8 @@ All the members on the team will need to follow the next template each time a bu
 * **Expected result:** There will be an explanation of what should happens after following the "Step to reproduce the bug".
 * **Screenshots :** Just if it's possible (maybe it's related with audio so this part is optional).
 
-## Our Labels
+### Our Labels
+![Logotipo](https://cdn.discordapp.com/attachments/555497331848380447/685629382273794131/unknown2.png)
 # Process for Quality Testing
 
 
