@@ -3,6 +3,8 @@
 **08/03/2020**  
 **TDD v0.6**
 
+This Tech Design Document can be updated until the desired goals for an alpha version are decided.
+
 # Table of Contents
 * [1. Introduction](#introduction)
 * [2. Technical Goals](#technical-goals)
@@ -39,16 +41,25 @@ This is the Tech Design Document for **Unnamed Game**. This project will be deve
   * RTS Battle System
 
 # 3. Target Platform
-|Hardware       |Requirements            |
-|:------------- |:---------------------- |
-|CPU            |                        |
-|GPU            |                        |
-|RAM            |4096 MB                 |
-|Free Disk Space|250 MB                  |
-|OS             |Windows 10 (any version)|
+|Hardware       |Requirements                        |
+|:------------- |:---------------------------------- |
+|CPU            |2.4 Ghz i3 or greater (4 HW threads)|
+|GPU            |nVidia: GT 430 or better desktop GPU|
+|RAM            |4096 MB                             |
+|Free Disk Space|250 MB                              |
+|OS             |Windows 10 (any version)            |
 
 # 4. External Tools to Develop
+To develop this project will be used Visual Studio Community 2017 v15.9, and Tiled.
+
 # 5. Branching Policy
+The team will use a Feature Branching Development, trying to use a Gitflow like policy. So, the repository will have two main branches: master and develop(development).
+Every time someone wants to implement a new feature, a new branch will be branch off from the develop branch, to avoid further issues. Once the feature is created, the develop branch will merge into the feature branch, to solve all the merging issues that can occur, and then, when solved, merge it into the develop branch. (make sure to check the work done before merging)  
+The features will stack up in the develop branch, so it's important for the developers to keep the feature branches they are using updated. Once it has all the features to launch a release version, the develop branch will create a pull request to a release branch, the testing will be done, and after bug fixing, the code will be merged back into develop, and merged into master branch to create the release build. If, after launching a release, a bug is found, a hotxif branch should be created and proceed as when solving bugs in the release branch. To create this hotfix branch is optional, since the code is the same as in the release branch, so it could be merged or pulled into release, solve the bugs and then launch a release again.
+
+![branches-example](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Wiki/images/BranchPolicy.png?raw=true)
+*GitHub Branching Policy diagram*
+
 # 6. Code Style Guidelines
   ## 6.1. Naming Conventions
   ## 6.2. Variables
