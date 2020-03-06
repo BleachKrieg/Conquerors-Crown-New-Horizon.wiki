@@ -69,5 +69,5 @@ In the top bar there is a pause button and all the resources that the player own
 
 //Image//
 
-#Guidelines for the UI
+# Guidelines for the UI
 We decided to follow the guidelines of the original Warcraft 2, but improving a little bit in the art.
