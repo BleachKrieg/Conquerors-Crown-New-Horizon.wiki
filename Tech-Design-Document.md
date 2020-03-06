@@ -21,6 +21,7 @@ All the code files need to follow a set of rules, to keep it clean, understandab
 5. All the variable groups should be tabbed until their **names are horizontally aligned**. There is no need for all the variable groups in the same file to be aligned.
 
 Code Example:
+
 `uint      life_points;
  Texture   sprite;
 
