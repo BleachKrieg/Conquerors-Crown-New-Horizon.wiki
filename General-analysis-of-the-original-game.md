@@ -9,6 +9,8 @@
 
   * [Gameplay](#Gameplay)
 
+  * [Units and buildings](#Units-and-buildings)
+
   * [Technical profile](#Technical-profile)
 
   * [Market positioning](#Market-positioning)
@@ -57,7 +59,13 @@ When you think that have enough troops and a powerful base, you can start your o
 
 (insert gameplay photo)
 
+## Units and buildings
 In the first table there's the human and orc troops that you can recuite and in the second one there's all the constructions that you can build (depending on the section that you're playing):
+
+| Humans | Orcs | Explanation | Humans image | Orcs image |
+| ---------- | ---------- | ---------- | ---------- | ---------- |
+| Farmer | Pawn | ImageH | ImageO |
+| Town hall | Humans | Gatherer | AAA |
 
 
 ## Technical profile
