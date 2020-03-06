@@ -79,5 +79,7 @@ The external QA playtesting will be similar in time to the Internal, but the mai
 
 External playesting template:
 1. **Presentation:**
-First we will explain who we are(the team), our goal and the reason to do this playtesting.
+
+First we will explain who we are(the team), our goal and the reason to do this playtesting, at least **2 min**.
+
 2. 
