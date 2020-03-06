@@ -8,6 +8,9 @@ In this document we will describe the graphical appearance, mood and artistic st
 
 # Art Style
 
+![concept-art](https://i.pinimg.com/564x/2d/39/eb/2d39eb8741dfe048b2537d268099f0f2.jpg?raw=true)
+
+
 # Technical guideline
 
 All of the art files in our project are placed in the textures folder, then we divde the game art in 5 files: units, buldings, maps, ui and miscellaneous. We divde the buildngs and units sprites in humans and orcs. We have a sprite sheet for each unit and two general sprite sheets for the buildings. 
