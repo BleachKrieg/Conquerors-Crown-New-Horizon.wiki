@@ -1,14 +1,25 @@
-**Table of Contents:**
-* [UML](#uml)
-* [Code Style](#code-style)
-* [Target Hardware](#target-hardware)
-* [Performance Budgets](#performance-budgets)
-* [Branching Policy](#branching-policy)
-* [Version List](#version-list)
-* [External Libraries](#external-libraries)
-* [Build Delivery Method](#build-delivery-method)
-
-# UML
+# Table of Contents
+* [Introduction]()
+* [Technical Goals]()
+* [Target Platform]()
+* [External Tools to Develop]()
+* [Branching Policy]()
+* [Code Style Guidelines]()
+  * [1. Naming Conventions]()
+  * [2. Variables]()
+  * [3. Loops]()
+  * [4. Conditionals]()
+  * [5. Classes and Structs]()
+  * [6. XML]()
+  * [7. Comments]()
+  * [8. Clean and Efficient]()
+* [UML]()
+* [Target Hardware]()
+* [Performance Budgets]()
+* [Data Layout]()
+* [Version List]()
+* [External Libraries]()
+* [Build Delivery Method]()
 
 # Code Style
 All the code files need to follow a set of rules, to keep it clean, understandable and efficient. After the creation of this document, the rules cannot be changed, but new ones can be added.
@@ -34,18 +45,3 @@ Just seeing function names, a coder should know what it does, so the name must b
 
 
 ## Clean and Efficient
-
-
-
-# Target Hardware
-
-# Performance Budgets
-
-# Branching Policy
-
-# Version List
-
-# External Libraries
-
-# Build Delivery Method
-
