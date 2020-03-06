@@ -4,7 +4,7 @@ In this document we will describe the graphical appearance, mood and artistic st
 * [Units](#Units)
 * [Buildings](#Buildings)
 * [Maps](#Maps)
-
+* [Miscellaneous](#miscellaneous)
 
 # Art Style
 
@@ -27,3 +27,4 @@ In this document we will describe the graphical appearance, mood and artistic st
 
 # Maps
 
+# Miscellaneous
