@@ -15,6 +15,13 @@
   
 * [Other inspiring games](#Other-inspiring-games)
 
+  * [Age of Empires 2](#Age-of-Empires-2)  
+
+  * [StarCraft 2](#StarCraft-2)
+
+  * [Civilization IV](#Civilization-IV)
+
+  * [Warhammer 40,000: Dawn of War](#Warhammer-40,000:-Dawn-of-War)
 
 # RTS genre
 A real-time strategy or RTS is a videogame sub-genre of the strategy games which his main characteristic is that it's not turn based (TBS). 
@@ -111,4 +118,15 @@ Here are some scores about the game:
 | MacUser | 4.5/5
 
 # Other inspiring games
+In this section will be displayed the most iconic RTS games that has been a revolution for the industry of this genre:
 
+## Age of Empires 2
+It's a RTS developed by Ensemble Studios and published by Microsoft. It's set in the Middle Ages and contains thirteen playable civilizations. The reception was very positive and sold two milion copies the first two months and won multiple awards.
+
+![Photo_AoE2](https://media.discordapp.net/attachments/555497331848380447/685631275968757793/maxresdefault.png?width=795&height=448)
+
+## StarCraft 2
+
+## Civilization IV
+
+## Warhammer 40,000: Dawn of War
