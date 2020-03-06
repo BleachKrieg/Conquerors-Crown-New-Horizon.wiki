@@ -65,6 +65,7 @@ To keep the code clean and efficient it is needed to maintain a set of rules whe
   ## 6.1. Naming Conventions
 * All names, for variables, classes, methods and others, must be written in english.
 * All names, for variables, classes, methods and others, must never have more than one meaning.
+* Numbers should be avoided in any case.
 * Work with private variables, and use Get/Set methods to get or set the varaibles values. Do not use synonyms.
 ### Indentation:  
 *using Allman style*
@@ -143,8 +144,44 @@ COLLIDER_TYPE    collider_type;
 collider_type = COLLIDER_TYPE::WALL_COLLIDER;
 ```
 ### Constants:
+Must be all uppercase using underscore to separate words, as enums.
+```
+MAX_COLLIDERS
+```
+### Functions & Methods:
+* Must be define what it does.
+* All written in lower case, except the first letter of each word(can be more than one word).
+```
+Blit();
+CheckState();
+```
+Code lines should not be too long and get off the screen for one of the sides. So that, we can split the code lines to keep easy to read. It can be split like:  
+  * After a comma
+  * After an operator  
+If the code is splited in more than one line, all the lines should be aligned with the beginning of the start of the expression.
+```
+if ((collider.type == BULLET_COLLIDER && collider_two.type == HEAD_COLLIDER) ||
+    (collider.type == BULLET_COLLIDER && collider_two.type == HEAD_COLLIDER))
+```
+### Includes:
+The includes should separated between types and ordered by:
+1. Internal Libraries
+2. External Libraries
+3. Own Files
+```
+#include <vector>
+#include <array>
+
+#include "SDL/include/SDL_rect.h"
+
+#include "entities.h"
+```
 
   ## 6.2. Variables
+Names representing a collection of numbers must be in plural
+int values[];
+Bool variables should use the is prefix
+bool isSet, isVisible, isOpen;
   ## 6.3. Loops
   ## 6.4. Conditionals
   ## 6.5. Classes and Structs
