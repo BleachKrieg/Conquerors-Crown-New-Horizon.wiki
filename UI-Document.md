@@ -1,0 +1,23 @@
+# About Warcraft 2 UI
+The Warcraft 2 UI is made out of simple squares outside the game window so that it doesn't interfere with the view and doesn't distract the player. The only elements that overlap to the game are the selection boxes and the mouse.
+
+//Image//
+
+In the left bar we can find the pause and menu buttons, the minimap, the information about the selected entities and the buttons for their possible actions. And on the top bar we find the different resources that owns the player.
+
+### Change:
+After seeing this UI we thought it was a little ugly and does not have good usability, so we thought about using the UI from Warcraft 3 and adapt it.
+
+# Warcarft 3 UI
+
+The Warcraft 3 UI is much better than the old one, it has an artistic design so it's prettier and it has better usability and accessibility.
+
+//Image//
+
+This game has a big modders community that makes content to customize the game as you like. We wanted a UI at least similar to the Warcraft 2 UI so we searched in this modders community for a UI design inspired or similar to the one in Warcraft 2.
+We found this UI:
+
+//Image//
+
+# Our UI Implementation
+
