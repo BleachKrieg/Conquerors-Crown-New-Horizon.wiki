@@ -1,7 +1,7 @@
 **Unnamed Game**  
 **BleachKrieg**  
 **08/03/2020**  
-**TDD v0.6**
+**TDD v0.8**
 
 This Tech Design Document can be updated until the desired goals for an alpha version are decided.
 
@@ -93,7 +93,7 @@ must be in lowercase
 width
 ```
 * Compound Name:  
-All in lowercase, with low bar
+All in lowercase, separated with underscore
 ```
 life_points
 ```
@@ -103,6 +103,46 @@ life_points
 i
 count
 ```
+* Generic Variables:  
+When a variable is used only once inside a module, and can be named as its type, it should be named as it.
+```
+Collider*    collider;
+```
+* Declaration:
+When declared, between the variable type and the variable name, should not be a space, but tabs. When there are small blocks of declared varaibles, the should be aligned. (no need to be aligned if they are in different blocks)
+```
+uint          life_points;
+PlayerState   player_state;
+uint          armor;
+
+// same file, different block
+
+uint    number;
+bool    activated;
+```
+### Enums:
+Must be completely in uppercase and words separated with underscore.
+```
+COLLIDER_TYPE
+```
+* Enum items must start with the name of the item, for a better code development, followed with the name of the enum. If the name of the enum is long and composed it can be shortened.
+```
+enum PLAYER_STATE_MACHINE
+{
+IDLE_STATE,
+// or
+IDLE_PSM,
+}
+```
+* When creating a variable of the enum, the variable should be named after the enum.
+```
+COLLIDER_TYPE    collider_type;
+```
+* When changing an enum type variable, must be done using the enum item.
+```
+collider_type = COLLIDER_TYPE::WALL_COLLIDER;
+```
+### Constants:
 
   ## 6.2. Variables
   ## 6.3. Loops
