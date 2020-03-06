@@ -9,8 +9,6 @@
 
   * [Gameplay](#Gameplay)
 
-  * [Units and buildings](#Units-and-buildings)
-
   * [Technical profile](#Technical-profile)
 
   * [Market positioning](#Market-positioning)
@@ -57,16 +55,9 @@ You start with a single peasant, which you have to use to build the Town Hall (y
 
 When you think that have enough troops and a powerful base, you can start your offensive expansion around the map. You have to move your troops and attack your enemy, gaining the control of strategy zones. When you have a neutral or enemy zone controlled, you can construct another Town Hall and crate a little base in order to generate more resources and troops. The game finishes when you defeat all enemy troops and destroy all structures but normally the enemy surrenders before that happens in order to not waste time.
 
+All the troops and buildings of the game can be seen in the Art bible section.
+
 (insert gameplay photo)
-
-## Units and buildings
-In the first table there's the human and orc troops that you can recuite and in the second one there's all the constructions that you can build (depending on the section that you're playing):
-
-| Humans | Orcs | Explanation | Humans image | Orcs image |
-| ---------- | ---------- | ---------- | ---------- | ---------- |
-| Farmer | Pawn | ImageH | ImageO |
-| Town hall | Humans | Gatherer | AAA |
-
 
 ## Technical profile
 
