@@ -24,7 +24,7 @@ All the code files need to follow a set of rules, to keep it clean, understandab
 ## Function Names
 Just seeing function names, a coder should know what it does, so the name must be descriptive of what it does.
 1. Use **lowercase for the name**.
-2. If the name has more than one word, **every one, exctep the first one**, should have the first letter **in uppercase**.
+2. If the name has more than one word, **every one, except the first one**, should have the first letter **in uppercase**.
 3. Try to **avoid symbols and numbers**.
 
 ## Classes
