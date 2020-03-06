@@ -26,15 +26,24 @@ We adapted the contents of the Warcraft 2 UI to the warcraft 3 UI in this way (t
 
 ## Menus flow diagram
 //Image//
-##Main menu
+## Main menu
 //Image//
-##Options menu
+## Options menu
 //Image//
-##Credits menu
+## Credits menu
 //Image//
-##Pause menu
+## Pause menu
 //Image//
-##In-game UI
+## In-game UI
 //Image//
 
 ### Details of the In-game UI
+The minimap has a [fog of war effect](https://nerdburglars.net/what-is-fog-of-war/) and shows the troops and the buildings locations.
+
+//Image//
+
+Next to the minimap there is the image of the selected troop with his life.
+
+//Image//
+
+After the image there is a panel where all the selected troops will show up.
