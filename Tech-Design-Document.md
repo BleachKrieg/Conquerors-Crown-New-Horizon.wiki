@@ -3,8 +3,6 @@
 **08/03/2020**  
 **TDD v0.8**
 
-+
-
 # Table of Contents
 * [1. Introduction](#introduction)
 * [2. Technical Goals](#technical-goals)
