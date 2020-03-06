@@ -33,13 +33,14 @@ We will be using github issues to keep track of the bugs, enhancements or other 
 ![Logotipo](https://cdn.discordapp.com/attachments/555497331848380447/685224093796401229/imatge_projecet.png)
 # Milestone delivery protocol
 ### Mandatory Milestones
+The weeek before each mandatory delivery our team will be making 3 times more sesions of testing.
 There will be 3 obligatory milestones over all the projects these will be: 
 
 Vertical slice, Alpha and Gold.
 ![Logotipo](https://cdn.discordapp.com/attachments/555497331848380447/685233620570603525/PROJECTE_EWE.png)
 
 ### Non Mandatory Milestones
-As a team we have decided that every Friday there will be A Build made, this means the next few days they will be for searching as many bugs as possible and fixing them.
+As a team we have decided that every Friday there will be a Build made, this means the next few days there will be a QA testing session with the purpose of searching as many bugs as possible,reporting them and also fixing them.
 # Bug properties
 
 
