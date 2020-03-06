@@ -49,9 +49,10 @@ All the members on the team will need to follow the next template each time a bu
 * **Title:** Brief phrase pointing out what the bug is about.
 * **Description:** Short explanation of the bug found.
 * **Class:** Type of bug found, depending on the way it changes or affects our game it will be classified as: 
-* * **A:** 
-* * **B:**
-* * **C:**
+  * **A:** Major bug that makes the game crash or freeze permanently (making not playable the game).
+  * **B:** This kind of bug will make the game less playable like gameplay bug or game logic bug but the game still works
+ (example: insted of jumping 3 meters jumps 1).
+  * **C:**
 
 # Process for Quality Testing
 
