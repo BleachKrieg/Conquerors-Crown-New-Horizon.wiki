@@ -9,13 +9,15 @@ The music, instead, is the original of the game.
 
 # Content
 
-Audio files are divided into 2 folders that contain music files and SFX files. The music folder, at the same time, has 2 folders that correspond to orc and human music.
+Audio files are divided into 2 folders that contain music files and SFX files. 
 
-| Title | Description |
+## Music
+The music folder, at the same time, has 2 folders that correspond to orc and human music.
+
+| Sound type | Description |
 | ---------- | -------------------------------------------------------------- |
-| lbalba | blabla |
+| [Intro music](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/Music) | This tracks are played in the game main menu, before starting playing. There are 2 different files to choose. |
 
 # Technical guideline:
 
 Audio files are named with the first letter of every word in capitals, and are separated by underscores. The extension of the music files is .ogg and .wav for SFX files. 
-***
