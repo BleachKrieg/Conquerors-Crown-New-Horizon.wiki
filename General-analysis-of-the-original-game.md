@@ -61,6 +61,9 @@ All the troops and buildings of the game can be seen in the Art bible section.
 ![Photo_History](https://media.discordapp.net/attachments/555497331848380447/685546987294031914/hqdefault.png)
 
 ## Technical profile
+Due to this game had a release for Battle.net and it was made for two OS, it has different specs tables.
+
+When it was first released (PC and Mac):
 
 
 ## Market positioning
