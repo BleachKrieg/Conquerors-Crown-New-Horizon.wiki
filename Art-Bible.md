@@ -14,7 +14,7 @@ In this document we will describe the graphical appearance, mood and artistic st
 
 | Sprite | Faction | Unit |
 | ---------- | -------------------------------------------------------------- |----------------------------------------- |
-| ![gatherer](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Wiki/Gifs/Peasant.gif?raw=true) | Humans | [Gatherer](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/textures/Music)|
+| ![gatherer](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Wiki/Gifs/Peasant.gif?raw=true) | Humans | [Gatherer](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/textures/units/Human Sprites)|
 | ![footman](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Wiki/Gifs/Footman.gif?raw=true) | Humans | Swordman |
 | ![archer](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Wiki/Gifs/Archer.gif?raw=true) | Humans | Archer |
 | ![knight](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Wiki/Gifs/Knight.gif?raw=true) | Humans | Knight |
