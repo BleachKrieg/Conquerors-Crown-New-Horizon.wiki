@@ -37,4 +37,4 @@ We adapted the contents of the Warcraft 2 UI to the warcraft 3 UI in this way (t
 ##In-game UI
 //Image//
 
-#Details of the In-game UI
+### Details of the In-game UI
