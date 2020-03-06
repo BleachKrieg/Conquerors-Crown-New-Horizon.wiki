@@ -58,7 +58,7 @@ When you think that have enough troops and a powerful base, you can start your o
 
 All the troops and buildings of the game can be seen in the Art bible section.
 
-(insert gameplay photo)
+![Photo_History](https://media.discordapp.net/attachments/555497331848380447/685546987294031914/hqdefault.png)
 
 ## Technical profile
 
