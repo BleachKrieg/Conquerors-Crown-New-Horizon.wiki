@@ -22,14 +22,14 @@ All the code files need to follow a set of rules, to keep it clean, understandab
 
 Code Example:
 
-`uint      life_points;
- Texture   sprite;
+`uint      life_points;`
+`Texture   sprite;`
 
- // piece of code
+`// piece of code`
 
- uint  armor;
- uint  damage;
-`
+`uint  armor;`
+`uint  damage;`
+
 
 # Target Hardware
 
