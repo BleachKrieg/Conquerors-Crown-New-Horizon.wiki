@@ -21,10 +21,13 @@ SFX folder has a large number of files that are divided into 7 folders: Ambient,
 | [Ambient](https://github.com/BleachKrieg/Proyecto-II/blob/master/Forrest%20Dash/Game/Audio/SFX/Ambient/Birds_chirping.wav) | It only contains one file that correspond to birds chirping, which is played during all the game. |
 
 ### Buildings
+Here we have all SFX related with building construction, destruction, placement/cancellation and burn.
 | Sound type | Description |
 | ---------- | -------------------------------------------------------------- |
-| [Buildings](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Buildings) | Here we have all SFX related with building construction, destruction, placement/cancellation and burn. Also, there is a special file for city main building when it is destroyed. |
-
+| [Building Destroyed](https://github.com/BleachKrieg/Proyecto-II/blob/master/Forrest%20Dash/Game/Audio/SFX/Buildings/Building_Destroyed.wav) |  This file is valid for building destruction for both sides, while the building is not the main one. |
+| [Building Placement](https://github.com/BleachKrieg/Proyecto-II/blob/master/Forrest%20Dash/Game/Audio/SFX/Buildings/Building_Placement.wav) |  This is also valid for both sides. It is used when a building is selected with the mouse and placed in one part of the map. |
+| [Cancel Building](https://github.com/BleachKrieg/Proyecto-II/blob/master/Forrest%20Dash/Game/Audio/SFX/Buildings/Cancel_Building.wav) |  Valid for both sides. When one building is selected and is wanted to be demolished, then this SFX sounds. |
+| [Main building destroyed](https://github.com/BleachKrieg/Proyecto-II/blob/master/Forrest%20Dash/Game/Audio/SFX/Buildings/City_Building_Death_1.wav) |  When the main building is destroyed in one of both sides. |
 ### Combat
 | Sound type | Description |
 | ---------- | -------------------------------------------------------------- |
