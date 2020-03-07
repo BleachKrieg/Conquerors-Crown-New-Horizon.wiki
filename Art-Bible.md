@@ -8,7 +8,7 @@ In this document we will describe the graphical appearance, mood and artistic st
 
 # Art Style
 
-![concept-art](https://i.pinimg.com/564x/2d/39/eb/2d39eb8741dfe048b2537d268099f0f2.jpg?)
+![concept-art](https://i.pinimg.com/564x/2d/39/eb/2d39eb8741dfe048b2537d268099f0f2.jpg?width=795&height=448)
 
 
 # Technical guideline
