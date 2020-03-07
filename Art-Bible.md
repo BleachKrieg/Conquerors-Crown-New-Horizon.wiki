@@ -6,11 +6,14 @@ In this document we will describe the graphical appearance, mood and artistic st
 * [Maps](#Maps)
 * [Miscellaneous](#miscellaneous)
 
+
 # Art Style
 
 Warcraft II is a strategy game situated in a fantastic world where humans fight orcs, so all the art has to point in that direction. That means all the buildings, troops, even UI. The art in Warcraft II is quite colorfull and it has a diverse color palette. 
 
 Our game won't be like Warcraft II in terms of gameplay but we would like to follow it's artistic mood, thats why we will use the same color palette and in general the art will be the same.
+
+_All the art in our game is from Warcraft II and downloaded from https://www.spriters-resource.com/pc_computer/warcraft2/_
 
 <img src="https://i.pinimg.com/564x/2d/39/eb/2d39eb8741dfe048b2537d268099f0f2.jpg" width="300">
 <img src="https://github.com/BleachKrieg/Proyecto-II/blob/master/Wiki/images/Tiled%20Concept.PNG" width="310">
@@ -68,5 +71,5 @@ We have 4 sprite sheets for the buildings, two humans and two orcs. Then one for
 
 # Miscellaneous
 
+There is more art which can't be classified neither in buildings, units or map tiles but we might use in a future, click [here](https://github.com/BleachKrieg/Proyecto-II/tree/master/Forrest%20Dash/Game/textures/misc) to see the sprites.
 
-All the art in our game is from Warcraft II and downloaded from https://www.spriters-resource.com/pc_computer/warcraft2/
