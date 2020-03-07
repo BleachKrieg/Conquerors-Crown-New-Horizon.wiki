@@ -1,7 +1,7 @@
 Welcome to _______ wiki!
 # Game title
 
-![](https://github.com/BleachKrieg/Proyecto-II/blob/master/Wiki/images/Campi%C3%B1a_imperial_warhammer_el_juego_de_rol_4%C2%AA_edici%C3%B3n.png?raw=true)
+![](https://github.com/BleachKrieg/Proyecto-II/blob/master/Wiki/images/Campi%C3%B1a_imperial_warhammer_el_juego_de_rol_4%C2%AA_edici%C3%B3n.jpg?raw=true)
 
 _As the old world crumbles, your explorers are looking for new lands to establish your rule. Send your troops across the sea, establish a new and prosper colony and expand your dominions. Ensure a new future for your people, in case your kingdom shall fall, not all will be lost. But beware, even though war may not have reached these lands, you'll face other dangers too, how long will your new colony last, will you be able to overcome the challenge and prove worthy of your crown? Or maybe your kingdom's name and your own will be forgotten in the passage of time?_
 
