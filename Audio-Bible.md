@@ -54,11 +54,13 @@ This folder has all orc troop voices. As humans, they have 2 different SFX when 
 | [Ogre](https://github.com/BleachKrieg/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Orcs/Ogre) |All SFX that correspond to orc ogre. SFX when is selected, moved or is attacking (ogre select 1 and 2, ogre move 1 and 2, and ogre yes attack 1 and 2), war cry sound (ogre war cry), and death sound (ogre death).
 | [Troll](https://github.com/BleachKrieg/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Orcs/Troll) |All SFX that correspond to orc troll. SFX when is selected, moved or is attacking (troll select 1 and 2, troll move 1 and 2, and troll yes attack 1 and 3), and death sound (troll death). He doesn't have war cry sound.
 ### UI
-
+And finally, all sounds related with button click, game pause, and quests are included here.
 | Sound type | Description |
 | ---------- | -------------------------------------------------------------- |
-| [UI](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/UI) |And finally, all sounds related with button click, game pause, and quests are included here.
-
+| [Important button click](https://github.com/BleachKrieg/Proyecto-II/blob/master/Forrest%20Dash/Game/Audio/SFX/UI/Big_Button_Click.wav) |It is used when player clicks in an important button, such as start game.
+| [Game paused](https://github.com/BleachKrieg/Proyecto-II/blob/master/Forrest%20Dash/Game/Audio/SFX/UI/Game_Pause.wav) |It is played when player pause the game.
+| [Good job](https://github.com/BleachKrieg/Proyecto-II/blob/master/Forrest%20Dash/Game/Audio/SFX/UI/Good_Job.wav) |When player recruits troops, it is rewarded with this sound.
+| [Item received](https://github.com/BleachKrieg/Proyecto-II/blob/master/Forrest%20Dash/Game/Audio/SFX/UI/Item_Received.wav) |It is played When player recruits a battle item or other player give it to him.
 # Technical guideline:
 Audio files are named with the first letter of every word in capital letters, and are separated by underscores. The extension of the music files is .ogg and .wav for SFX files. All folders start with capital letters.
 
