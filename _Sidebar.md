@@ -3,7 +3,7 @@
 * [1. General analysis of the original game](https://github.com/BleachKrieg/Proyecto-II/wiki/1.-General-analysis-of-the-original-game)
   * [1.1 RTS genre](https://github.com/BleachKrieg/Proyecto-II/wiki/1.-General-analysis-of-the-original-game/#1-RTS-genre)
   * [1.2. Other inspiring games](https://github.com/BleachKrieg/Proyecto-II/wiki/1.-General-analysis-of-the-original-game/#3-Other-inspiring-games)
-* [2. GDD](https://github.com/BleachKrieg/Proyecto-II/wiki/2.-GDD)
+* [2. Game Design Document](https://github.com/BleachKrieg/Proyecto-II/wiki/2.-GDD)
   * [2.1. Game Pilars](https://github.com/BleachKrieg/Proyecto-II/wiki/2.-GDD/#1-Game-Pilars)
   * [2.2. Narrative Structure](https://github.com/BleachKrieg/Proyecto-II/wiki/2.-GDD/#2-Narrative-Structure)
   * [2.3. Gameplay and mechanics](https://github.com/BleachKrieg/Proyecto-II/wiki/2.-GDD/#3-Gameplay-and-mechanics)
