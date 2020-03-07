@@ -32,20 +32,20 @@ Here we have all SFX related with building construction, destruction, placement/
 | [Human building construction](https://github.com/BleachKrieg/Proyecto-II/blob/master/Forrest%20Dash/Game/Audio/SFX/Buildings/Human_Building_Construction.wav) |  Human construction SFX for medium or large buildings. |
 | [Orc building construction](https://github.com/BleachKrieg/Proyecto-II/blob/master/Forrest%20Dash/Game/Audio/SFX/Buildings/Orc_Building_Built.wav) |  Orc construction SFX for medium or large buildings. |
 | [Building burning](https://github.com/BleachKrieg/Proyecto-II/blob/master/Forrest%20Dash/Game/Audio/SFX/Buildings/Orc_Human_Medium_Building_Fire_1.wav) |  In both sides, when a building is attacked and it burns. |
+
 ### Combat
+All battle SFX are placed here.
 | Sound type | Description |
 | ---------- | -------------------------------------------------------------- |
-| [Combat](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Combat) | All battle SFX are placed here. Each unit has different SFX: Troll (axe throwing), archer (archer throwing), orc (metal heavy chop), footman (metal light slice). Only grunt and knight have the same SFX (metal medium chop). 
+| [Combat](https://github.com/BleachKrieg/Proyecto-II/blob/master/Forrest%20Dash/Game/Audio/SFX/Combat/Arrow_Throwing.wav) | Each unit has different SFX: Troll (axe throwing), archer (archer throwing), orc (metal heavy chop), footman (metal light slice). Only grunt and knight share the same SFX (metal medium chop). 
 
-### Looting
-
-### Human
+### Humans
 This folder has all human troop voices.
 | Sound type | Description |
 | ---------- | -------------------------------------------------------------- |
-| [](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Combat) |FIX SOUNDS
+| [Archer](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Combat) |FIX SOUNDS
 
-### Orc
+### Orcs
 This folder has all orc troop voices.
 | Sound type | Description |
 | ---------- | -------------------------------------------------------------- |
