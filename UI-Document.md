@@ -72,5 +72,7 @@ In the top bar there is a pause button and all the resources that the player own
 We decided to follow the guidelines of the original Warcraft 2, but improving a little bit in the art. By following the Warcraft 2 guidelines i mean that the main texture is stone and the icons will be ripped from the original game.
 
 We spent some days searching for the menus font and didn't find it. We agreed to use a different font but similar and found this one:
+
 [[https://github.com/BleachKrieg/Proyecto-II/blob/master/Wiki/images/FontImage.PNG]]
+
 [Alagard Font](https://www.dafont.com/es/alagard.font?text=Continue+game&back=bitmap) made by Hewett Tsoi.
