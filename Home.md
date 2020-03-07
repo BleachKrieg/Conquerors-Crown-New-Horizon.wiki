@@ -9,49 +9,42 @@ _As the old world crumbles, your explorers are looking for new lands to establis
 BleachKrieg is formed by a group of nine eager students, who wish to deliver new experiences through developing videogames but also have fun while doing it. We are all passionate about gaming and we want to express that in our videogames, which we aim to improve both in technique and design every day. Our most important goal is for you to enjoy our product, and so we will be happy to hear about any form of feedback about our work. Feel free to search through this wiki to inform yourself about our game or our modus operandi.
 
 ## Links
-* [BleachKrieg](https://github.com/BleachKrieg)
-* Albert Garcia Belerda
-Lead
+* ### [BleachKrieg](https://github.com/BleachKrieg)
 
-[Github Account](https://github.com/Ap011y0n)
+* Albert Garcia Belerda
+  * Lead
+  * [Github Account](https://github.com/Ap011y0n)
 
 * Carlos Redolar Torres
-Management
+  * Management
 
 * Pol de la torre Solé
-QA
-
-[Github Account](https://github.com/polf780)
+  * QA
+  * [Github Account](https://github.com/polf780)
 
 * Marc Palma Turón
-Code
-
-[Github Account](https://github.com/marcpt98)
+  * Code
+  * [Github Account](https://github.com/marcpt98)
 
 * Marc Rosell Hernàndez
-Code
-
-[Github Account](https://github.com/MarcRosellH)
+  * Code
+  * [Github Account](https://github.com/MarcRosellH)
 
 * Pol Galán i Morales
-Design
-
-[Github Account](https://github.com/pgalmor)
+  * Design
+  * [Github Account](https://github.com/pgalmor)
 
 * Òscar Royo Moreno
-UI
-
-[Github Account](https://github.com/oscarroyo4)
+  * UI
+  * [Github Account](https://github.com/oscarroyo4)
 
 * Pau Raurell Gomis
-Art
-
-[Github Account](https://github.com/pauraurell)
+  * Art
+  * [Github Account](https://github.com/pauraurell)
 
 * Pol Camacho Banal
-Audio
-
-[Github Account](https://github.com/polcamacho)
+  * Audio
+  * [Github Account](https://github.com/polcamacho)
 
 # Index
 [Home](https://github.com/BleachKrieg/Proyecto-II/wiki)
