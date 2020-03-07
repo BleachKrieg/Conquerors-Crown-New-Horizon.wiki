@@ -1,5 +1,5 @@
 # Description and style
-Warcraft 2 is a medieval fantasy game, so it has to have an audio style that fits with it. According to this, music has to be epic and energetic to transmit emotions to the player.
+Warcraft 2 is a medieval fantasy game, so it has to have an audio style that fits with it. According to this, music has to be epic and energetic to transmit to the player the same senses as if he was playing the Warcraft II original game.
 
 # Content
 Audio files are divided into 2 folders that contain music files and SFX files. 
