@@ -5,7 +5,7 @@
   * [1.2. Other inspiring games](https://github.com/BleachKrieg/Proyecto-II/wiki/1.-General-analysis-of-the-original-game/#3-Other-inspiring-games)
 * [2. Game Design Document](https://github.com/BleachKrieg/Proyecto-II/wiki/2.-Game-Design-Document)
   * [2.1. Game Pilars](https://github.com/BleachKrieg/Proyecto-II/wiki/2.-Game-Design-Document/#1-Game-Pilars)
-  * [2.2. Narrative Structure](https://github.com/BleachKrieg/Proyecto-II/wiki/2.-Game-Design-Document/#2-Narrative-Structure)
+  * [2.2. Plot](https://github.com/BleachKrieg/Proyecto-II/wiki/2.-Game-Design-Document#2-plot)
   * [2.3. Gameplay and mechanics](https://github.com/BleachKrieg/Proyecto-II/wiki/2.-Game-Design-Document/#3-Gameplay-and-mechanics)
   * [2.4. Resources](https://github.com/BleachKrieg/Proyecto-II/wiki/2.-Game-Design-Document/#4-Resources)
   * [2.5. Units](https://github.com/BleachKrieg/Proyecto-II/wiki/2.-Game-Design-Document/#5-Units)
