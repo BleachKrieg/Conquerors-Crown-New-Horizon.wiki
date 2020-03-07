@@ -46,10 +46,11 @@ This folder has all human troop voices.
 | [Archer](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Combat) |FIX SOUNDS
 
 ### Orcs
-This folder has all orc troop voices.
+This folder has all orc troop voices. As humans, they have 2 different SFX when they are selected, moved or are attacking (that can be chosen or combined), one war cry sound that is played before attacking, and one death sound when they die.
 | Sound type | Description |
 | ---------- | -------------------------------------------------------------- |
-| [Peon](https://github.com/BleachKrieg/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Orcs/Peon) |All SFX that correspond to orc peon. When is selected, moves or it attacks, it has 2 different SFX (peon select 1 and 2, peon move 1 and 2 and peon yes attack 1 and 2) that can be chosen or combined. Also, it has one warc cry sound (peon war cry) that is played before attacking, one death sound (peon death) when it dies, and two building sounds: peon job done, when it finishes one building, and peon cannot build there, when is not possible to build something because terrain is occupied or is in map limits.
+| [Peon](https://github.com/BleachKrieg/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Orcs/Peon) |All SFX that correspond to orc peon. SFX When he is selected, moved or is attacking (peon select 1 and 2, peon move 1 and 2, and peon yes attack 1 and 2), war cry sound (peon war cry), and death sound (peon death). Also, he has two building sounds: peon job done, when he finishes one building, and peon cannot build there, when he is not able to build something because terrain is occupied or construction is oustide map limits.
+| [Grunt](https://github.com/BleachKrieg/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Orcs/Peon) |All SFX that correspond to orc grunt. SFX when is selected, moved or is attacking (grunt select 1 and 2, grunt move 1 and 2, and grunt yes attack 1 and 2), war cry sound (grunt war cry), and death sound (grunt death).
 ### UI
 
 | Sound type | Description |
