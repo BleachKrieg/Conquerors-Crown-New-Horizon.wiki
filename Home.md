@@ -1,4 +1,6 @@
 Welcome to _______ wiki!
+
+[https://github.com/BleachKrieg/Proyecto-II/wiki/1.-General-analysis-of-the-original-game](Next Page >)
 # Game title
 
 ![](https://github.com/BleachKrieg/Proyecto-II/blob/master/Wiki/images/Campi%C3%B1a_imperial_warhammer_el_juego_de_rol_4%C2%AA_edici%C3%B3n.jpg?raw=true)
