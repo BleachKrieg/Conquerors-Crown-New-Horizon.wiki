@@ -82,4 +82,5 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 [Go Back to Top](https://github.com/BleachKrieg/Proyecto-II/wiki#game-title)
+
 [Next >](https://github.com/BleachKrieg/Proyecto-II/wiki/1.-General-analysis-of-the-original-game)
