@@ -65,6 +65,7 @@ The music, instead, is the original of the game.
 * [General audio source](https://www.sounds-resource.com/search/?q=warcraft). Here we found almost all SFX we need.
 * [Music background](https://downloads.khinsider.com/game-soundtracks/album/warcraft-2-tides-of-darkness-cda). All background music, from humans and orcs.
 * [Main menu music](https://www.youtube.com/watch?v=GUF12vUSlUQ). 
+* [Intro music](https://www.youtube.com/watch?v=fTFhPiBWnDA).
 * [Troops moving](https://www.youtube.com/watch?v=fk6un-ck-S4). 
 * [Birds chirping]. One background SFX.
 * [Axe throwing](https://audiojungle.net/item/axe-throw-whoosh/13603179).
