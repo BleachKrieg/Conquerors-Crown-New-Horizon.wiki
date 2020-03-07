@@ -8,17 +8,17 @@ Audio files are divided into 2 folders that contain music files and SFX files.
 The music folder, at the same time, has 2 folders that correspond to orc and human music.
 | Sound type | Description |
 | ---------- | -------------------------------------------------------------- |
-| [Intro music](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/Music) | This soundtracks are played in the game main menu, before starting the game. There are 2 different files to choose. |
-| [Human](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/Music/Human) | If the player has chosen human side, all this tracks will be available. Battle files (5) are the background soundtracks, while briefing files (1) are for game instructions. Finally, there are 2 files for victory and defeat. |
+| [Intro music](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/Music) | This soundtracks are played in the game main menu, before starting the game. There are 2 different files: Warcraft II intro music, that is played in the intro scene, and Warcraft II main menu music, that is played in the main menu. |
+| [Human](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/Music/Human) | If the player has chosen human side, all this tracks will be available. Battle files (5) are the background soundtracks, while briefing files (1) are for game instructions. Finally, there are 2 files for victory and defeat when the game has finished. |
 | [Orc](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/Music/Orc) | In this case files are the same as humans, but adapted to the orc side: 5 battle files, one briefing file and 2 files for victory and defeat. |
 
 ## SFX
-SFX folder has a large number of files that are divided into 7 folders: Ambient, Buildings, Combat, Looting, Humans, Orcs, and UI.
+SFX folder has a large number of files that are divided into 7 folders: Ambient, Buildings, Combat, Humans, Orcs, Resources, and UI.
 
 ### Ambient
 | Sound type | Description |
 | ---------- | -------------------------------------------------------------- |
-| [Ambient](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Ambient) | It contains all files related to game environment and troops movement. |
+| [Ambient](https://github.com/BleachKrieg/Proyecto-II/blob/master/Forrest%20Dash/Game/Audio/SFX/Ambient/Birds_chirping.wav) | It only contains one file that correspond to birds chirping, which is played during all the game. |
 
 ### Buildings
 | Sound type | Description |
@@ -50,7 +50,7 @@ This folder has all orc troop voices.
 | [UI](https://github.com/Va1-Ha11-A/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/UI) |And finally, all sounds related with button click, game pause, and quests are included here.
 
 # Technical guideline:
-Audio files are named with the first letter of every word in capitals, and are separated by underscores. The extension of the music files is .ogg and .wav for SFX files. 
+Audio files are named with the first letter of every word in capital letters, and are separated by underscores. The extension of the music files is .ogg and .wav for SFX files. All folders start with capital letters.
 
 # References:
 Almost all the SFX that are present in the game are been extracted from Warcraft III, because they have better quality than Wacraft II SFX. But when we were getting all the audio, we missed some sound effects and we took them from other websites.
