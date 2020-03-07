@@ -50,7 +50,9 @@ This folder has all orc troop voices. As humans, they have 2 different SFX when 
 | Sound type | Description |
 | ---------- | -------------------------------------------------------------- |
 | [Peon](https://github.com/BleachKrieg/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Orcs/Peon) |All SFX that correspond to orc peon. SFX When he is selected, moved or is attacking (peon select 1 and 2, peon move 1 and 2, and peon yes attack 1 and 2), war cry sound (peon war cry), and death sound (peon death). Also, he has two building sounds: peon job done, when he finishes one building, and peon cannot build there, when he is not able to build something because terrain is occupied or construction is oustide map limits.
-| [Grunt](https://github.com/BleachKrieg/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Orcs/Peon) |All SFX that correspond to orc grunt. SFX when is selected, moved or is attacking (grunt select 1 and 2, grunt move 1 and 2, and grunt yes attack 1 and 2), war cry sound (grunt war cry), and death sound (grunt death).
+| [Grunt](https://github.com/BleachKrieg/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Orcs/Grunt) |All SFX that correspond to orc grunt. SFX when is selected, moved or is attacking (grunt select 1 and 2, grunt move 1 and 2, and grunt yes attack 1 and 2), war cry sound (grunt war cry), and death sound (grunt death).
+| [Ogre](https://github.com/BleachKrieg/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Orcs/Ogre) |All SFX that correspond to orc ogre. SFX when is selected, moved or is attacking (ogre select 1 and 2, ogre move 1 and 2, and ogre yes attack 1 and 2), war cry sound (ogre war cry), and death sound (ogre death).
+| [Troll](https://github.com/BleachKrieg/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Orcs/Troll) |All SFX that correspond to orc troll. SFX when is selected, moved or is attacking (troll select 1 and 2, troll move 1 and 2, and troll yes attack 1 and 3), war cry sound (troll war cry), and death sound (troll death).
 ### UI
 
 | Sound type | Description |
@@ -68,6 +70,6 @@ The music, instead, is the original of the game.
 * [Main menu music](https://www.youtube.com/watch?v=GUF12vUSlUQ). 
 * [Intro music](https://www.youtube.com/watch?v=fTFhPiBWnDA).
 * [Troops moving](https://www.youtube.com/watch?v=fk6un-ck-S4). 
-* [Birds chirping].
+* [Birds chirping](https://www.freesoundslibrary.com/birds-chirping-sound-effect/).
 * [Axe throwing](https://audiojungle.net/item/axe-throw-whoosh/13603179).
-* [Archer throwing]. (https://www.youtube.com/watch?v=b8Hosv--r4g).
+* [Archer throwing](https://www.youtube.com/watch?v=b8Hosv--r4g).
