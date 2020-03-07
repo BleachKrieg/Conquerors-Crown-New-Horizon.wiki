@@ -67,6 +67,9 @@ When you think that have enough troops and a powerful base, you can start your o
 
 All the troops and buildings of the game can be seen in the Art bible section.
 
+In this link, you can read the Warcraft II manual of the Battle.net Edition: [Warcraft II
+Battle.net Edition](http://ftp.blizzard.com/pub/misc/Warcraft%202%20Battlenet%20edition.PDF)
+
 ![Photo_History](https://media.discordapp.net/attachments/555497331848380447/685546987294031914/hqdefault.png)
 
 ## Technical profile
