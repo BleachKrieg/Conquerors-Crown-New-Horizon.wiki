@@ -49,7 +49,7 @@ This folder has all human troop voices.
 This folder has all orc troop voices.
 | Sound type | Description |
 | ---------- | -------------------------------------------------------------- |
-| [Peon](https://github.com/BleachKrieg/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Orcs/Peon) |All SFX that correspond to orc peon. When is selected, moves or it attacks, it has 2 different SFX (peon select 1 and 2, peon move 1 and 2 and peon yes attack 1 and 2) that can be chosen or combined. Also, it has 
+| [Peon](https://github.com/BleachKrieg/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Orcs/Peon) |All SFX that correspond to orc peon. When is selected, moves or it attacks, it has 2 different SFX (peon select 1 and 2, peon move 1 and 2 and peon yes attack 1 and 2) that can be chosen or combined. Also, it has one warc cry sound (peon war cry) that is played before attacking, one death sound (peon death) when it dies, and two building sounds: peon job done, when it finishes one building, and peon cannot build there, when is not possible to build something because terrain is occupied or is in map limits.
 ### UI
 
 | Sound type | Description |
