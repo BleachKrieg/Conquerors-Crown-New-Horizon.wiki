@@ -12,9 +12,9 @@ Warcraft II is a strategy game situated in a fantastic world where humans fight 
 
 Our game won't be like Warcraft II in terms of gameplay but we would like to follow it's artistic mood, thats why we will use the same color palette and in general the art will be the same.
 
-<img src="https://i.pinimg.com/564x/2d/39/eb/2d39eb8741dfe048b2537d268099f0f2.jpg" width="350">
-<img src="https://github.com/BleachKrieg/Proyecto-II/blob/master/Wiki/images/Tiled%20Concept.PNG" width="370">
-<img src="https://github.com/BleachKrieg/Proyecto-II/blob/master/Wiki/images/Color%20palette%20example.PNG" width="100">
+<img src="https://i.pinimg.com/564x/2d/39/eb/2d39eb8741dfe048b2537d268099f0f2.jpg" width="330">
+<img src="https://github.com/BleachKrieg/Proyecto-II/blob/master/Wiki/images/Tiled%20Concept.PNG" width="340">
+<img src="https://github.com/BleachKrieg/Proyecto-II/blob/master/Wiki/images/Color%20palette%20example.PNG" width="90">
 
 _Warcraft II concept art_         &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;        _concept of our game made with tiled and its color palette_
 
