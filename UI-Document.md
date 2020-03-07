@@ -70,4 +70,4 @@ In the top bar there is a pause button and all the resources that the player own
 //Image//
 
 # Guidelines for the UI
-We decided to follow the guidelines of the original Warcraft 2, but improving a little bit in the art.
+We decided to follow the guidelines of the original Warcraft 2, but improving a little bit in the art. By following the Warcraft 2 guidelines i mean that the main texture is stone and the icons will be ripped from the original game.
