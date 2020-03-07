@@ -56,3 +56,9 @@ Audio files are named with the first letter of every word in capitals, and are s
 Almost all the SFX that are present in the game are been extracted from Warcraft III, because they have better quality than Wacraft II SFX. But when we were getting all the audio, we missed some sound effects and we took them from other websites.
 The music, instead, is the original of the game.
 * [General audio source](https://www.sounds-resource.com/search/?q=warcraft). Here we found almost all SFX we need.
+* [Music background](https://downloads.khinsider.com/game-soundtracks/album/warcraft-2-tides-of-darkness-cda). All background music, from humans and orcs.
+* [Main menu music](https://www.youtube.com/watch?v=GUF12vUSlUQ). 
+* [Troops moving](https://www.youtube.com/watch?v=fk6un-ck-S4). 
+* [Birds chirping]. One background SFX.
+* [Axe throwing]
+* [Archer throwing]
