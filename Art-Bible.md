@@ -19,7 +19,7 @@ _All the art in our game is from Warcraft II and downloaded from https://www.spr
 <img src="https://github.com/BleachKrieg/Proyecto-II/blob/master/Wiki/images/Tiled%20Concept.PNG" width="310">
 <img src="https://github.com/BleachKrieg/Proyecto-II/blob/master/Wiki/images/Color%20palette%20example.PNG" width="80">
 
-_Warcraft II concept art_         &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;        _concept of our game made with tiled and its color palette_
+_Warcraft II concept art_        &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;        _concept of our game made with tiled and its color palette_
 
 # Technical guideline
 
@@ -50,23 +50,26 @@ _Human units color palette_  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; _Orc unit
 
 We have 4 sprite sheets for the buildings, two humans and two orcs. Then one for summer and one for winter in each faction.
 
-![human-summer](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Forrest%20Dash/Game/textures/buildings/Human%20Buildings/human_buildings_summer.png?raw=true)
+<img src="https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Forrest%20Dash/Game/textures/buildings/Human%20Buildings/human_buildings_summer.png" width="440">
 
-![human-winter](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Forrest%20Dash/Game/textures/buildings/Human%20Buildings/human_buildings_winter.png?raw=true)
+<img src="https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Forrest%20Dash/Game/textures/buildings/Human%20Buildings/human_buildings_winter.png" width="440">
 
 # Maps
 
+The tiles we will be using to create the scenarios are 32px x 32px and we have 3 types of them: summer, winter and wasteland.
+
 [Summer Tiles](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Forrest%20Dash/Game/textures/maps/summer_map_tiles.png)
 
-![summer-tiles](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Forrest%20Dash/Game/textures/maps/summer_map_tiles.png?raw=true)
+
+<img src="https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Forrest%20Dash/Game/textures/maps/summer_map_tiles.png" width="440">
 
 [Winter Tiles](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Forrest%20Dash/Game/textures/maps/winter_map_tiles.png)
 
-![winter-tiles](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Forrest%20Dash/Game/textures/maps/winter_map_tiles.png?raw=true)
+<img src="https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Forrest%20Dash/Game/textures/maps/winter_map_tiles.png" width="440">
 
 [Wastelant Tiles](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Forrest%20Dash/Game/textures/maps/wasteland_map_tiles.png)
 
-![wasteland-tiles](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Forrest%20Dash/Game/textures/maps/wasteland_map_tiles.png?raw=true)
+<img src="https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Forrest%20Dash/Game/textures/maps/wasteland_map_tiles.png" width="440">
 
 
 # Miscellaneous
