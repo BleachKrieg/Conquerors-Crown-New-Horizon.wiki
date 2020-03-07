@@ -23,6 +23,8 @@
 
   * [Warhammer 40,000: Dawn of War](#Warhammer-40,000:-Dawn-of-War)
 
+  * [Rome Total War](#Rome-Total-War)
+
 # RTS genre
 A real-time strategy or RTS is a videogame sub-genre of the strategy games which his main characteristic is that it's not turn based (TBS). 
 
@@ -121,12 +123,22 @@ Here are some scores about the game:
 In this section will be displayed the most iconic RTS games that has been a revolution for the industry of this genre:
 
 ## Age of Empires 2
-It's a RTS developed by Ensemble Studios and published by Microsoft. It's set in the Middle Ages and contains thirteen playable civilizations. The reception was very positive and sold two milion copies the first two months and won multiple awards.
+It's a RTS developed by Ensemble Studios and published by Microsoft in 1999. It's set in the Middle Ages and contains thirteen playable civilizations. The reception was very positive and sold two milion copies the first two months and won multiple awards.
 
 ![Photo_AoE2](https://media.discordapp.net/attachments/555497331848380447/685631275968757793/maxresdefault.png?width=795&height=448)
 
 ## StarCraft 2
+It's a science fiction RTS developed and published by Blizzard Entertainment in 2010. This game revolves around three species: Terrans, Zerg and Protoss in a futuristic enviroment. It was met with critical acclaim and was praised for itsengaging gameplay and new features and storytelling. Starcraft 2 at his release date became the fastest selling RTS game with over three million copies in the first month.
 
-## Civilization IV
+![Photo_Sc2](https://media.discordapp.net/attachments/555497331848380447/685635010576777392/maxresdefault.png?width=795&height=448)
 
 ## Warhammer 40,000: Dawn of War
+It's a military science fiction RTS developed by Relic Entertainment and published by THQ in 2004. It's based on the tabletop game Warhammer 40,000. Upon release, it was congratulated for its varied and balanced factions and units, its polished presentation, the unit animations and the UI. By early 2009 the game and its expansion together had sold 4 milion copies.
+
+![Photo_W4](https://media.discordapp.net/attachments/555497331848380447/685637134819918041/maxresdefault.png?width=795&height=448)
+
+## Rome Total War
+It's a strategy video game developed by The Creative Assembly and originally published by Activision in 2004 (later his publishing rights passed to Sega). The game takes place from 270 BCE to 14 CE, sowcasing the final centuries of the Republican period and early decades of the imperial period of Ancient Rome. In his release, recieved widespread acclaim from critics and in the next years it was referred as one of the greatest video games of all time. That year, it was the 20th best selling computer game selling 390,000 copies and earning $16.8 milion only in the United States by August 2006.
+
+![Photo_W4](https://media.discordapp.net/attachments/555497331848380447/685639999281954980/rome-total-war-screenshot.png?width=596&height=447)
+
