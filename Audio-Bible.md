@@ -49,7 +49,7 @@ This folder has all human troop voices.
 This folder has all orc troop voices.
 | Sound type | Description |
 | ---------- | -------------------------------------------------------------- |
-| [Peon](https://github.com/BleachKrieg/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Orcs/Peon) |All SFX that correspond to orc peon. When is selected, moves or it attacks, it has 2 different SFX (peon select 1 and 2, peon move 1 and 2 and peon yes attack 1 and 2) that can be chosen or combined.  
+| [Peon](https://github.com/BleachKrieg/Proyecto-II/tree/master/Forrest%20Dash/Game/Audio/SFX/Orcs/Peon) |All SFX that correspond to orc peon. When is selected, moves or it attacks, it has 2 different SFX (peon select 1 and 2, peon move 1 and 2 and peon yes attack 1 and 2) that can be chosen or combined. Also, it has 
 ### UI
 
 | Sound type | Description |
@@ -67,6 +67,6 @@ The music, instead, is the original of the game.
 * [Main menu music](https://www.youtube.com/watch?v=GUF12vUSlUQ). 
 * [Intro music](https://www.youtube.com/watch?v=fTFhPiBWnDA).
 * [Troops moving](https://www.youtube.com/watch?v=fk6un-ck-S4). 
-* [Birds chirping]. One background SFX.
+* [Birds chirping].
 * [Axe throwing](https://audiojungle.net/item/axe-throw-whoosh/13603179).
 * [Archer throwing]. (https://www.youtube.com/watch?v=b8Hosv--r4g).
