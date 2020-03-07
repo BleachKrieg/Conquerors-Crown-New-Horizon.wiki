@@ -13,15 +13,24 @@ Warcraft II is a strategy game situated in a fantastic world where humans fight 
 Our game won't be like Warcraft II in terms of gameplay but we would like to follow it's artistic mood, thats why we will use the same color palette and in general the art will be the same.
 
 <img src="https://i.pinimg.com/564x/2d/39/eb/2d39eb8741dfe048b2537d268099f0f2.jpg" width="380">
+<img src="https://github.com/BleachKrieg/Proyecto-II/blob/master/Wiki/images/Tiled%20Concept.PNG" width="380">
+<img src="https://github.com/BleachKrieg/Proyecto-II/blob/master/Wiki/images/Color%20palette%20example.PNG" width="100">
+
+_Warcraft II concept art_         &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;        _concept of our game made with tiled and its color palette_
 
 # Technical guideline
 
 All of the art files in our project are placed in the textures folder, then we divde the game art in 5 files: units, buldings, maps, ui and miscellaneous. We divde the buildngs and units sprites in humans and orcs. We have a sprite sheet for each unit and two general sprite sheets for the buildings. 
 
-All files are in png format and the untits sprite sheets are 512px x 512px or 1024px x 1024px. The nomenclature for the units is: "faction"_"name_of_the_unit", for example human_archer or orc_grunt. 
+The software used to create the sprite sheets is Photoshop cs6. All files are in png format and the untits sprite sheets are 512px x 512px or 1024px x 1024px. The nomenclature for the units is: "faction"_"name_of_the_unit", for example human_archer or orc_grunt. 
 
 # Units
-These are the units that are expected to be in our game. By clicking the name of the unit you can see the full sprite sheet.
+These are the units that are expected to be in our game. By clicking the name of the unit you can see the full sprite sheet. 
+
+<img src="https://github.com/BleachKrieg/Proyecto-II/blob/master/Wiki/images/Color%20palette%20human%20units.PNG" width="80"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+<img src="https://github.com/BleachKrieg/Proyecto-II/blob/master/Wiki/images/Color%20palette%20orc%20units.PNG" width="80">
+
+_Human units color palette_  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; _Orc units color palette_
 
 | Sprite | Faction | Unit |
 | ---------- | -------------------------------------------------------------- |----------------------------------------- |
