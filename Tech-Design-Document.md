@@ -110,7 +110,7 @@ When a variable is used only once inside a module, and can be named as its type,
 Collider*    collider;
 ```
 * Declaration:
-When declared, between the variable type and the variable name, should not be a space, but tabs. When there are small blocks of declared varaibles, the should be aligned. (no need to be aligned if they are in different blocks)
+When declared, between the variable type and the variable name, should not be a space, but tabs. When there are small blocks of declared variables, the should be aligned. (no need to be aligned if they are in different blocks)
 ```
 uint          life_points;
 PlayerState   player_state;
