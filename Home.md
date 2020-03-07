@@ -20,7 +20,7 @@ We are a group of nine eager students, who wish to deliver new experiences throu
 # License
 MIT License
 
-Copyright (c) 2019 Ap011y0n, JBGelsenorJ & maciadalmau
+Copyright (c) 2020 BleachKrieg
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
