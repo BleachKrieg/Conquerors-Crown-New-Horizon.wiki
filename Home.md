@@ -51,7 +51,7 @@ BleachKrieg is formed by a group of nine eager students, who wish to deliver new
 # Index
 [Home](https://github.com/BleachKrieg/Proyecto-II/wiki)
 * [1. General analysis of the original game](https://github.com/BleachKrieg/Proyecto-II/wiki/1.-General-analysis-of-the-original-game)
-  * [1. RTS genre](#1-RTS-genre)
+  * [1. RTS genre](https://github.com/BleachKrieg/Proyecto-II/wiki/1.-General-analysis-of-the-original-game/#1-RTS-genre)
     * [1.2. Warcraft II](#2-Warcraft-II)
     * [1.2.1. History of the game](#21-History-of-the-game)
     * [1.2.2. Plot and narrative](#22-Plot-and-narrative)
