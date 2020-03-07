@@ -12,7 +12,7 @@ Warcraft II is a strategy game situated in a fantastic world where humans fight 
 
 Our game won't be like Warcraft II in terms of gameplay but we would like to follow it's artistic mood, thats why we will use the same color palette and in general the art will be the same.
 
-<img src="https://i.pinimg.com/564x/2d/39/eb/2d39eb8741dfe048b2537d268099f0f2.jpg" width="400">
+<img src="https://i.pinimg.com/564x/2d/39/eb/2d39eb8741dfe048b2537d268099f0f2.jpg" width="380">
 
 # Technical guideline
 
