@@ -11,7 +11,6 @@
   * [2.5. Units](https://github.com/BleachKrieg/Proyecto-II/wiki/2.-Game-Design-Document/#5-Units)
   * [2.6. Buildings](https://github.com/BleachKrieg/Proyecto-II/wiki/2.-Game-Design-Document/#6-Buildings)
   * [2.7. Enemies](https://github.com/BleachKrieg/Proyecto-II/wiki/2.-Game-Design-Document/#7-Enemies)
-  * [2.8. Win Condition](https://github.com/BleachKrieg/Proyecto-II/wiki/2.-Game-Design-Document/#8-Win-Condition)
 * [3. UI Document](https://github.com/BleachKrieg/Proyecto-II/wiki/3.-UI-Document)
   * [3.1. About Warcraft 2 UI](https://github.com/BleachKrieg/Proyecto-II/wiki/3.-UI-Document/#1-About-Warcraft-2-UI)
   * [3.2. Warcarft 3 UI](https://github.com/BleachKrieg/Proyecto-II/wiki/3.-UI-Document/#2-Warcarft-3-UI)
