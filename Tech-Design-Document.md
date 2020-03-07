@@ -57,6 +57,8 @@ The team will use a Feature Branching Development, trying to use a Gitflow like 
 Every time someone wants to implement a new feature, a new branch will be branch off from the develop branch, to avoid further issues. Once the feature is created, the develop branch will merge into the feature branch, to solve all the merging issues that can occur, and then, when solved, merge it into the develop branch. (make sure to check the work done before merging)  
 The features will stack up in the develop branch, so it's important for the developers to keep the feature branches they are using updated. Once it has all the features to launch a release version, the develop branch will create a pull request to a release branch, the testing will be done, and after bug fixing, the code will be merged back into develop, and merged into master branch to create the release build. If, after launching a release, a bug is found, a hotxif branch should be created and proceed as when solving bugs in the release branch. To create this hotfix branch is optional, since the code is the same as in the release branch, so it could be merged or pulled into release, solve the bugs and then launch a release again.
 
+Anything that is not code or development related, can be pushed into develop branch directly.
+
 ![branches-example](https://github.com/Va1-Ha11-A/Proyecto-II/blob/master/Wiki/images/BranchPolicy.png?raw=true)
 *GitHub Branching Policy diagram*
 
@@ -176,9 +178,14 @@ The includes should separated between types and ordered by:
 
 #include "entities.h"
 ```
-
+### Variable in iterators:
+* If it is a number use i and, j and k for nested loops.
+* Else, use standard naming convention.
+```
+for (int i = 0; i < limit; ++i)
+```
   ## 6.2. Variables
-Names representing a collection of numbers must be in plural
+* When naimng a variable that represents a collection of it, the name must be in plural.
 int values[];
 Bool variables should use the is prefix
 bool isSet, isVisible, isOpen;
@@ -188,6 +195,8 @@ bool isSet, isVisible, isOpen;
   ## 6.6. XML
   ## 6.7. Comments
   ## 6.8. Clean and Efficient
+code blocks for better reading and understanding
+comments
 # 7. UML
 # 8. Target Hardware
 # 9. Performance Budgets
