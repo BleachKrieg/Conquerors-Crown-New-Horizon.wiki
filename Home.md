@@ -14,10 +14,12 @@ BleachKrieg is formed by a group of nine eager students, who wish to deliver new
 
 ![Logo](https://raw.githubusercontent.com/BleachKrieg/Proyecto-II/master/Wiki/images/BLEACHKRIEG%20LOGO.png)
 
+* ### [BleachKrieg](https://github.com/BleachKrieg) on github
+* ### [Team Twitter](https://twitter.com/bleachkrieg)
 
-## Links
-* ### [BleachKrieg](https://github.com/BleachKrieg)
-  * [Team Twitter](https://twitter.com/bleachkrieg)
+![](https://github.com/BleachKrieg/Conquerors-Crown-New-Horizon/blob/master/Wiki/images/twitter.png?raw=true)
+## Our team
+
 
 * Albert Garcia Belerda
   * Lead
