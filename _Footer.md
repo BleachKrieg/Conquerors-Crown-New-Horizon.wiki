@@ -1,1 +1,2 @@
-.
+## Disclaimer
+Conquerors Crown: New-Horizon is a non-profit game for educational purposes only. We won't earn any profit from it nor intend to earn it. All the assets used in this project from the original Warcraft II: Tides of Darkness are property of Blizzard Entertainment. Our objective is to practice and learn more techniques about game developing and make a small contribution to the marvelous videogame industry and it's community
