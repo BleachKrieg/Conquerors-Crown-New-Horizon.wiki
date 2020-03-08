@@ -2,7 +2,7 @@
 
 ###  Welcome to our wiki adventurer!
 
-# Conqueror’s Crown: New Horizon 
+![Game Title](https://github.com/BleachKrieg/Conquerors-Crown-New-Horizon/blob/master/Wiki/images/title.png?raw=true)
 
 ![](https://github.com/BleachKrieg/Proyecto-II/blob/master/Wiki/images/Campi%C3%B1a_imperial_warhammer_el_juego_de_rol_4%C2%AA_edici%C3%B3n.jpg?raw=true)
 
@@ -12,7 +12,11 @@ _As the old world crumbles, your explorers are looking for new lands to establis
 
 ![](https://github.com/BleachKrieg/Conquerors-Crown-New-Horizon/blob/master/Wiki/images/Group%20Photo.jpg?raw=true)
 
-BleachKrieg is formed by a group of nine students, in their second year of the Bachelor's degree in Video Game Design and Development (CITM-UPC), who wish to deliver new experiences through theirgames but also have fun while doing it. We are all passionate about gaming and we want to express that in our videogames, which we aim to improve both in technique and design every day. Our most important goal is for you to enjoy our product, and so we will be happy to hear about any form of feedback about our work. Feel free to search through this wiki to inform yourself about our game or our modus operandi.
+BleachKrieg is formed by a group of nine students, in their second year of the Bachelor's degree in Video Game Design and Development (CITM-UPC), who wish to deliver new experiences through their games but also have fun while doing it.
+
+ **Conquerors Crown: New Horizon** is the result of the "Project 2" subject, where we put in practice all our knowledge acquired throughout the year.
+
+We are all passionate about gaming and we want to express that in our videogames, which we aim to improve both in technique and design every day. Our most important goal is for you to enjoy our product, and so we will be happy to hear about any form of feedback about our work. Feel free to search through this wiki to inform yourself about our game or our modus operandi.
 
 ![Logo](https://github.com/BleachKrieg/Conquerors-Crown-New-Horizon/blob/master/Wiki/images/BLEACHKRIEG%20LOGO%20bigger.png?raw=true)
 
