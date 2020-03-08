@@ -1,4 +1,4 @@
-## Welcome to **Conqueror’s Crown: New Horizon** wiki!
+###  Welcome to **Conqueror’s Crown: New Horizon** wiki!
 
 [Next >](https://github.com/BleachKrieg/Proyecto-II/wiki/1.-General-analysis-of-the-original-game)
 # Game title
